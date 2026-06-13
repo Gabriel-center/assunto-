@@ -1,0 +1,1211 @@
+{
+  "id": "os-sentidos",
+  "theme": "Os Sentidos",
+  "explores": "gostos, conforto, estética e os prazeres do dia a dia",
+  "color": "#FCDDD0",
+  "textColor": "#7A3320",
+  "accent": "#CC6A48",
+  "symbol": "🍑",
+  "cards": [
+    {
+      "type": "question",
+      "text": "Qual cheiro te deixa instantaneamente feliz?"
+    },
+    {
+      "type": "question",
+      "text": "Qual comida você poderia comer todos os dias sem enjoar?"
+    },
+    {
+      "type": "question",
+      "text": "Qual som te traz uma sensação de paz?"
+    },
+    {
+      "type": "question",
+      "text": "Qual textura você acha irresistível ao toque?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sabor te transporta para um momento feliz?"
+    },
+    {
+      "type": "question",
+      "text": "Qual paisagem você poderia admirar por horas?"
+    },
+    {
+      "type": "question",
+      "text": "Qual música te dá vontade de dançar na hora?"
+    },
+    {
+      "type": "question",
+      "text": "Qual conforto simples você mais valoriza no dia a dia?"
+    },
+    {
+      "type": "question",
+      "text": "Qual bebida quente é o seu refúgio favorito?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lugar da sua casa te traz mais aconchego?"
+    },
+    {
+      "type": "question",
+      "text": "Qual cheiro de comida te dá água na boca?"
+    },
+    {
+      "type": "question",
+      "text": "Qual paisagem você considera a mais bonita que já viu?"
+    },
+    {
+      "type": "question",
+      "text": "Qual som da natureza te acalma instantaneamente?"
+    },
+    {
+      "type": "question",
+      "text": "Qual prato representa pura felicidade para você?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sensação física você adora num dia preguiçoso?"
+    },
+    {
+      "type": "question",
+      "text": "Qual aroma te lembra de uma pessoa especial?"
+    },
+    {
+      "type": "question",
+      "text": "Qual cor te transmite mais tranquilidade?"
+    },
+    {
+      "type": "question",
+      "text": "Qual comida você associa a momentos de celebração?"
+    },
+    {
+      "type": "question",
+      "text": "Qual ritual sensorial você cultiva para relaxar?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lugar tem o melhor clima na sua opinião?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sabor você considera o mais reconfortante?"
+    },
+    {
+      "type": "question",
+      "text": "Qual som de cidade você curiosamente aprecia?"
+    },
+    {
+      "type": "question",
+      "text": "Qual roupa te dá a sensação de conforto absoluto?"
+    },
+    {
+      "type": "question",
+      "text": "Qual cheiro do amanhecer você mais gosta?"
+    },
+    {
+      "type": "question",
+      "text": "Qual comida você adora preparar com as próprias mãos?"
+    },
+    {
+      "type": "question",
+      "text": "Qual paisagem urbana te encanta?"
+    },
+    {
+      "type": "question",
+      "text": "Qual música é a trilha sonora dos seus momentos bons?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sensação você busca quando quer se sentir bem?"
+    },
+    {
+      "type": "question",
+      "text": "Qual bebida gelada é a sua favorita num dia quente?"
+    },
+    {
+      "type": "question",
+      "text": "Qual ambiente te faz sentir imediatamente em casa?"
+    },
+    {
+      "type": "question",
+      "text": "Qual aroma te traz lembranças da sua infância?"
+    },
+    {
+      "type": "question",
+      "text": "Qual prato você pediria numa última refeição?"
+    },
+    {
+      "type": "question",
+      "text": "Qual som te dá vontade de fechar os olhos e relaxar?"
+    },
+    {
+      "type": "question",
+      "text": "Qual textura você associa a conforto?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sabor te surpreendeu positivamente na vida adulta?"
+    },
+    {
+      "type": "question",
+      "text": "Qual vista da janela você gostaria de ter?"
+    },
+    {
+      "type": "question",
+      "text": "Qual música te emociona toda vez que escuta?"
+    },
+    {
+      "type": "question",
+      "text": "Qual conforto você não abre mão num dia frio?"
+    },
+    {
+      "type": "question",
+      "text": "Qual cheiro de estação do ano você mais ama?"
+    },
+    {
+      "type": "question",
+      "text": "Qual comida da sua região você defende com orgulho?"
+    },
+    {
+      "type": "question",
+      "text": "Complete: 'O cheiro que mais amo no mundo é...'"
+    },
+    {
+      "type": "question",
+      "text": "Complete: 'A comida que me reconforta é...'"
+    },
+    {
+      "type": "question",
+      "text": "Complete: 'O som que me acalma é...'"
+    },
+    {
+      "type": "question",
+      "text": "Complete: 'O lugar mais aconchegante para mim é...'"
+    },
+    {
+      "type": "question",
+      "text": "Complete: 'A sensação que mais aprecio é...'"
+    },
+    {
+      "type": "question",
+      "text": "Complete: 'A música que define os meus melhores dias é...'"
+    },
+    {
+      "type": "question",
+      "text": "Complete: 'O sabor que me leva para a infância é...'"
+    },
+    {
+      "type": "question",
+      "text": "Complete: 'O conforto que eu mais valorizo é...'"
+    },
+    {
+      "type": "question",
+      "text": "Complete: 'A paisagem que me deixa em paz é...'"
+    },
+    {
+      "type": "question",
+      "text": "Complete: 'O aroma que me lembra de casa é...'"
+    },
+    {
+      "type": "question",
+      "text": "Qual prazer simples ilumina o seu dia?"
+    },
+    {
+      "type": "question",
+      "text": "Qual comida você considera um abraço em forma de prato?"
+    },
+    {
+      "type": "question",
+      "text": "Qual cheiro te faz desacelerar?"
+    },
+    {
+      "type": "question",
+      "text": "Qual som da sua casa você reconheceria em qualquer lugar?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lugar tem a melhor luz do dia para você?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sabor combina com um momento de descanso?"
+    },
+    {
+      "type": "question",
+      "text": "Qual textura você gosta de sentir nas mãos?"
+    },
+    {
+      "type": "question",
+      "text": "Qual música você coloca para começar bem o dia?"
+    },
+    {
+      "type": "question",
+      "text": "Qual aroma faz você se sentir acolhido?"
+    },
+    {
+      "type": "question",
+      "text": "Qual comida você gostaria de aprender a fazer perfeitamente?"
+    },
+    {
+      "type": "question",
+      "text": "Qual paisagem te dá vontade de respirar fundo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual som te transporta para um lugar feliz?"
+    },
+    {
+      "type": "question",
+      "text": "Qual conforto você prepara para si mesmo nos dias difíceis?"
+    },
+    {
+      "type": "question",
+      "text": "Qual cheiro te traz uma sensação de novidade?"
+    },
+    {
+      "type": "question",
+      "text": "Qual prato te lembra de uma pessoa querida?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sensação você adora ao acordar?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sabor é a sua definição de indulgência?"
+    },
+    {
+      "type": "question",
+      "text": "Qual ambiente te inspira a relaxar profundamente?"
+    },
+    {
+      "type": "question",
+      "text": "Qual música te faz viajar na imaginação?"
+    },
+    {
+      "type": "question",
+      "text": "Qual aroma você gostaria de ter sempre em casa?"
+    },
+    {
+      "type": "question",
+      "text": "Qual comida você associa a domingos preguiçosos?"
+    },
+    {
+      "type": "question",
+      "text": "Qual paisagem você gostaria de ver todos os dias?"
+    },
+    {
+      "type": "question",
+      "text": "Qual som te dá uma sensação de aconchego?"
+    },
+    {
+      "type": "question",
+      "text": "Qual textura te traz conforto imediato?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sabor te faz sorrir só de pensar?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lugar tem o ar mais gostoso de respirar?"
+    },
+    {
+      "type": "question",
+      "text": "Qual música é a sua companhia nas tardes tranquilas?"
+    },
+    {
+      "type": "question",
+      "text": "Qual cheiro te conecta com boas memórias?"
+    },
+    {
+      "type": "question",
+      "text": "Qual prato você faria para impressionar alguém?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sensação você busca ao final de um dia longo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual bebida você prepara com mais carinho?"
+    },
+    {
+      "type": "question",
+      "text": "Qual cantinho do mundo você considera o mais aconchegante?"
+    },
+    {
+      "type": "question",
+      "text": "Qual aroma te desperta a fome na hora?"
+    },
+    {
+      "type": "question",
+      "text": "Qual comida você comeria sem pensar nas calorias?"
+    },
+    {
+      "type": "question",
+      "text": "Qual paisagem te traz uma sensação de liberdade?"
+    },
+    {
+      "type": "question",
+      "text": "Qual som te faz sentir que está em casa?"
+    },
+    {
+      "type": "question",
+      "text": "Qual textura você associa a momentos de carinho?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sabor te lembra de uma viagem especial?"
+    },
+    {
+      "type": "question",
+      "text": "Qual ambiente te faz desligar do mundo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual música você guarda para os seus momentos só seus?"
+    },
+    {
+      "type": "question",
+      "text": "Qual cheiro te faz sentir que tudo vai ficar bem?"
+    },
+    {
+      "type": "question",
+      "text": "Qual comida você considera a mais reconfortante do mundo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual vista te enche os olhos de beleza?"
+    },
+    {
+      "type": "question",
+      "text": "Qual som da chuva, do mar ou do vento você prefere?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sensação tátil te traz mais prazer?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sabor você associa a felicidade pura?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lugar te faz sentir que o tempo desacelera?"
+    },
+    {
+      "type": "question",
+      "text": "Qual música te transporta de volta a uma época feliz?"
+    },
+    {
+      "type": "question",
+      "text": "Qual aroma te faz parar e apreciar o momento?"
+    },
+    {
+      "type": "question",
+      "text": "Qual prato você gostaria de comer numa noite especial?"
+    },
+    {
+      "type": "question",
+      "text": "Qual conforto você criaria para o seu refúgio ideal?"
+    },
+    {
+      "type": "question",
+      "text": "Qual cheiro define a sua estação do ano favorita?"
+    },
+    {
+      "type": "question",
+      "text": "Qual comida você associa ao carinho de alguém?"
+    },
+    {
+      "type": "question",
+      "text": "Qual paisagem você gostaria de pintar ou fotografar?"
+    },
+    {
+      "type": "question",
+      "text": "Qual som te dá uma sensação de plenitude?"
+    },
+    {
+      "type": "question",
+      "text": "Qual textura você adora num dia de descanso?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sabor te faz lembrar de uma celebração?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lugar te traz a melhor sensação de aconchego?"
+    },
+    {
+      "type": "question",
+      "text": "Qual música embala os seus pensamentos mais leves?"
+    },
+    {
+      "type": "question",
+      "text": "Qual aroma te faz sentir vivo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual comida você comeria devagar para aproveitar cada mordida?"
+    },
+    {
+      "type": "question",
+      "text": "Qual vista te faz suspirar de tão bonita?"
+    },
+    {
+      "type": "question",
+      "text": "Qual som te traz boas lembranças instantaneamente?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sensação você associa a um momento de paz?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sabor te conquistou recentemente?"
+    },
+    {
+      "type": "question",
+      "text": "Qual ambiente te faz sentir profundamente confortável?"
+    },
+    {
+      "type": "question",
+      "text": "Qual música você associa a momentos de pura alegria?"
+    },
+    {
+      "type": "question",
+      "text": "Qual cheiro te transporta para um lugar querido?"
+    },
+    {
+      "type": "question",
+      "text": "Qual comida você considera a mais especial da sua vida?"
+    },
+    {
+      "type": "question",
+      "text": "Qual paisagem te traz uma sensação de pertencimento?"
+    },
+    {
+      "type": "question",
+      "text": "Qual som te faz relaxar depois de um dia agitado?"
+    },
+    {
+      "type": "question",
+      "text": "Qual textura te dá uma sensação reconfortante?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sabor é a sua maior fraqueza?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lugar tem a atmosfera mais aconchegante para você?"
+    },
+    {
+      "type": "question",
+      "text": "Qual música você ouviria em looping num dia perfeito?"
+    },
+    {
+      "type": "question",
+      "text": "Qual aroma te faz sentir gratidão pelo momento presente?"
+    },
+    {
+      "type": "question",
+      "text": "Qual comida você associa às melhores reuniões da sua vida?"
+    },
+    {
+      "type": "question",
+      "text": "Qual vista você guardaria na memória para sempre?"
+    },
+    {
+      "type": "question",
+      "text": "Qual som da natureza te faz sentir conectado ao mundo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sensação você procura para se sentir em paz?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sabor representa um momento de pura felicidade?"
+    },
+    {
+      "type": "question",
+      "text": "Qual ambiente te inspira tranquilidade?"
+    },
+    {
+      "type": "question",
+      "text": "Qual música te dá uma sensação de leveza?"
+    },
+    {
+      "type": "question",
+      "text": "Qual cheiro te traz uma onda de boas memórias?"
+    },
+    {
+      "type": "question",
+      "text": "Qual comida você gostaria de saborear lentamente hoje?"
+    },
+    {
+      "type": "question",
+      "text": "Qual paisagem te faria sentir que vale a pena estar vivo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual som te traria conforto num momento difícil?"
+    },
+    {
+      "type": "question",
+      "text": "Qual textura você associa ao aconchego de casa?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sabor você dividiria com alguém especial?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lugar te faz sentir que pode simplesmente ser?"
+    },
+    {
+      "type": "question",
+      "text": "Qual música você associa aos seus momentos de gratidão?"
+    },
+    {
+      "type": "question",
+      "text": "Qual aroma te faz sentir que está exatamente onde deveria estar?"
+    },
+    {
+      "type": "question",
+      "text": "Qual comida você prepararia para celebrar a vida?"
+    },
+    {
+      "type": "question",
+      "text": "Qual paisagem te enche o coração de paz?"
+    },
+    {
+      "type": "question",
+      "text": "Qual som te faz sentir que o mundo é um bom lugar?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sensação você gostaria de prolongar para sempre?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sabor te traz a sensação de lar?"
+    },
+    {
+      "type": "question",
+      "text": "Qual ambiente te faz sentir verdadeiramente acolhido?"
+    },
+    {
+      "type": "question",
+      "text": "Qual música te acompanha nos seus momentos mais felizes?"
+    },
+    {
+      "type": "question",
+      "text": "Qual cheiro você gostaria de engarrafar para sempre?"
+    },
+    {
+      "type": "question",
+      "text": "Qual comida representa o seu maior prazer simples?"
+    },
+    {
+      "type": "question",
+      "text": "Qual vista te faz sentir uma profunda gratidão?"
+    },
+    {
+      "type": "question",
+      "text": "Qual som te traz a sensação de estar em segurança?"
+    },
+    {
+      "type": "question",
+      "text": "Qual textura te conforta nos dias de cansaço?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sabor te faz reviver uma boa lembrança?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lugar você considera o seu refúgio dos sentidos?"
+    },
+    {
+      "type": "question",
+      "text": "Qual prazer sensorial você gostaria de experimentar mais vezes?"
+    },
+    {
+      "type": "question",
+      "text": "Qual aroma te conecta com o seu eu mais tranquilo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual comida te traz a sensação de cuidado?"
+    },
+    {
+      "type": "question",
+      "text": "Qual fruta é a sua favorita absoluta?"
+    },
+    {
+      "type": "question",
+      "text": "Qual cheiro de livro novo ou velho você prefere?"
+    },
+    {
+      "type": "question",
+      "text": "Qual prato te lembra de um lugar específico?"
+    },
+    {
+      "type": "question",
+      "text": "Qual som te tira do estresse na hora?"
+    },
+    {
+      "type": "question",
+      "text": "Qual tecido você adora vestir?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sobremesa é a sua perdição?"
+    },
+    {
+      "type": "question",
+      "text": "Qual cheiro de tempero te dá vontade de cozinhar?"
+    },
+    {
+      "type": "question",
+      "text": "Qual cor combina com o seu humor favorito?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sensação de água você mais aprecia: chuva, mar ou piscina?"
+    },
+    {
+      "type": "question",
+      "text": "Qual aroma você sente e pensa 'isso é felicidade'?"
+    },
+    {
+      "type": "question",
+      "text": "Qual comida quentinha te conforta numa noite fria?"
+    },
+    {
+      "type": "question",
+      "text": "Qual som de manhã cedo te agrada?"
+    },
+    {
+      "type": "question",
+      "text": "Qual paisagem te faz querer parar o carro e olhar?"
+    },
+    {
+      "type": "question",
+      "text": "Qual cheiro de flor você mais gosta?"
+    },
+    {
+      "type": "question",
+      "text": "Qual bebida você associa a momentos de relaxamento?"
+    },
+    {
+      "type": "question",
+      "text": "Qual prato você nunca se cansa de comer?"
+    },
+    {
+      "type": "question",
+      "text": "Qual textura de comida você acha mais agradável?"
+    },
+    {
+      "type": "question",
+      "text": "Qual música te dá arrepios de tão bonita?"
+    },
+    {
+      "type": "question",
+      "text": "Qual cheiro de comida de rua te conquista?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sensação de sol na pele você adora?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lugar tem o silêncio mais gostoso para você?"
+    },
+    {
+      "type": "question",
+      "text": "Qual aroma de bebida você ama, mesmo que não beba?"
+    },
+    {
+      "type": "question",
+      "text": "Qual paisagem natural te deixa sem palavras?"
+    },
+    {
+      "type": "question",
+      "text": "Qual som repetitivo curiosamente te acalma?"
+    },
+    {
+      "type": "question",
+      "text": "Qual prato você associa ao aconchego de família?"
+    },
+    {
+      "type": "question",
+      "text": "Qual cheiro de chuva você mais gosta de sentir?"
+    },
+    {
+      "type": "question",
+      "text": "Qual comida você considera uma obra de arte?"
+    },
+    {
+      "type": "question",
+      "text": "Qual cor te traz uma sensação de energia?"
+    },
+    {
+      "type": "question",
+      "text": "Qual som de fundo te ajuda a relaxar?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sabor inesperado te conquistou?"
+    },
+    {
+      "type": "question",
+      "text": "Qual cheiro te faz viajar no tempo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual prato você gostaria de provar em outro país?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sensação de brisa você mais aprecia?"
+    },
+    {
+      "type": "question",
+      "text": "Qual música é a sua trilha sonora para cozinhar?"
+    },
+    {
+      "type": "question",
+      "text": "Qual aroma você associa a um lugar querido?"
+    },
+    {
+      "type": "question",
+      "text": "Qual comida você adora dividir com alguém?"
+    },
+    {
+      "type": "question",
+      "text": "Qual paisagem te transmite mais serenidade?"
+    },
+    {
+      "type": "question",
+      "text": "Qual som da natureza você ouviria por horas?"
+    },
+    {
+      "type": "question",
+      "text": "Qual textura você associa a momentos felizes?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sabor te traz a sensação de aconchego?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lugar tem o ar que você mais gosta de respirar?"
+    },
+    {
+      "type": "question",
+      "text": "Qual aroma você gostaria de ter no seu cantinho preferido?"
+    },
+    {
+      "type": "question",
+      "text": "Qual prato você cozinharia para mostrar carinho?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sensação você adora ao se aconchegar num cobertor?"
+    },
+    {
+      "type": "question",
+      "text": "Qual música te transporta para um momento de pura alegria?"
+    },
+    {
+      "type": "question",
+      "text": "Qual cheiro te faz sentir saudade do bom?"
+    },
+    {
+      "type": "question",
+      "text": "Qual comida você associa ao sabor da sua terra?"
+    },
+    {
+      "type": "question",
+      "text": "Qual cor te acalma só de olhar?"
+    },
+    {
+      "type": "question",
+      "text": "Qual som te traz uma sensação de aconchego imediato?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sabor você comeria todos os dias se pudesse?"
+    },
+    {
+      "type": "question",
+      "text": "Qual aroma te faz parar para apreciar a vida?"
+    },
+    {
+      "type": "question",
+      "text": "Qual prato te lembra de uma celebração especial?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sensação tátil te traz mais conforto?"
+    },
+    {
+      "type": "question",
+      "text": "Qual música embala os seus momentos de reflexão?"
+    },
+    {
+      "type": "question",
+      "text": "Qual cheiro de café, pão ou bolo te conquista?"
+    },
+    {
+      "type": "question",
+      "text": "Qual comida te faz fechar os olhos de prazer?"
+    },
+    {
+      "type": "question",
+      "text": "Qual paisagem você gostaria de contemplar agora?"
+    },
+    {
+      "type": "question",
+      "text": "Qual som do dia a dia você curiosamente aprecia?"
+    },
+    {
+      "type": "question",
+      "text": "Qual textura você associa a um momento de cuidado?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sabor te traz a sensação de estar em casa?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lugar te faz sentir uma paz profunda?"
+    },
+    {
+      "type": "question",
+      "text": "Qual aroma você gostaria de levar para qualquer lugar?"
+    },
+    {
+      "type": "question",
+      "text": "Qual prato você prepararia para um dia especial?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sensação você procura num momento de descanso?"
+    },
+    {
+      "type": "question",
+      "text": "Qual música te dá uma sensação de pertencimento?"
+    },
+    {
+      "type": "question",
+      "text": "Qual cheiro te conecta com uma boa memória da infância?"
+    },
+    {
+      "type": "question",
+      "text": "Qual comida te traz uma sensação de pura indulgência?"
+    },
+    {
+      "type": "question",
+      "text": "Qual vista te faz sentir uma profunda gratidão pela vida?"
+    },
+    {
+      "type": "question",
+      "text": "Qual som da água você acha mais relaxante?"
+    },
+    {
+      "type": "question",
+      "text": "Qual textura você gosta de sentir num dia preguiçoso?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sabor te faz sorrir de felicidade?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lugar tem a atmosfera mais convidativa para você?"
+    },
+    {
+      "type": "question",
+      "text": "Qual aroma te faz sentir que tudo está em paz?"
+    },
+    {
+      "type": "question",
+      "text": "Qual prato você associa às melhores conversas da sua vida?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sensação você adora ao acordar num dia tranquilo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual música você guarda para os seus momentos mais especiais?"
+    },
+    {
+      "type": "question",
+      "text": "Qual cheiro do mar, do campo ou da cidade você prefere?"
+    },
+    {
+      "type": "question",
+      "text": "Qual comida te traz a sensação de ser cuidado?"
+    },
+    {
+      "type": "question",
+      "text": "Qual paisagem te enche de inspiração?"
+    },
+    {
+      "type": "question",
+      "text": "Qual som te faz sentir profundamente relaxado?"
+    },
+    {
+      "type": "question",
+      "text": "Qual textura você associa a aconchego e segurança?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sabor te lembra de uma pessoa especial?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lugar te faz sentir que o tempo para?"
+    },
+    {
+      "type": "question",
+      "text": "Qual aroma você associa aos seus melhores momentos?"
+    },
+    {
+      "type": "question",
+      "text": "Qual prato você comeria devagar para aproveitar tudo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sensação física te traz mais alegria?"
+    },
+    {
+      "type": "question",
+      "text": "Qual música te dá vontade de aproveitar a vida?"
+    },
+    {
+      "type": "question",
+      "text": "Qual cheiro te faz sentir uma onda de boas lembranças?"
+    },
+    {
+      "type": "question",
+      "text": "Qual comida representa um momento feliz da sua vida?"
+    },
+    {
+      "type": "question",
+      "text": "Qual vista você guardaria no coração para sempre?"
+    },
+    {
+      "type": "question",
+      "text": "Qual som da natureza te faz sentir parte do mundo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual textura te conforta nos dias difíceis?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sabor é o seu maior prazer culposo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lugar te transmite a melhor sensação de aconchego?"
+    },
+    {
+      "type": "question",
+      "text": "Qual aroma te faz sentir vivo e presente?"
+    },
+    {
+      "type": "question",
+      "text": "Qual prato você dividiria numa noite especial?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sensação você gostaria de sentir com mais frequência?"
+    },
+    {
+      "type": "question",
+      "text": "Qual música te acompanha nos momentos de gratidão?"
+    },
+    {
+      "type": "question",
+      "text": "Qual cheiro você gostaria de poder guardar para sempre?"
+    },
+    {
+      "type": "question",
+      "text": "Qual comida representa o seu maior conforto?"
+    },
+    {
+      "type": "question",
+      "text": "Qual paisagem te faz sentir que vale a pena viver?"
+    },
+    {
+      "type": "question",
+      "text": "Qual som te traz uma sensação de segurança?"
+    },
+    {
+      "type": "question",
+      "text": "Qual textura você adora num dia de relaxamento?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sabor te faz reviver uma lembrança feliz?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lugar você considera o seu refúgio de sensações?"
+    },
+    {
+      "type": "question",
+      "text": "Qual prazer simples te traz mais felicidade?"
+    },
+    {
+      "type": "question",
+      "text": "Qual aroma te conecta com o seu eu mais sereno?"
+    },
+    {
+      "type": "question",
+      "text": "Qual comida te traz uma sensação de carinho?"
+    },
+    {
+      "type": "question",
+      "text": "Qual paisagem te faria suspirar de tão bela?"
+    },
+    {
+      "type": "question",
+      "text": "Qual textura você associa a momentos de afeto?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sabor te transporta para uma boa viagem?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lugar te faz desligar completamente da rotina?"
+    },
+    {
+      "type": "question",
+      "text": "Qual música você ouviria num dia absolutamente perfeito?"
+    },
+    {
+      "type": "question",
+      "text": "Qual cheiro te faz sentir que está exatamente onde deveria?"
+    },
+    {
+      "type": "question",
+      "text": "Qual vista te enche o coração de calma?"
+    },
+    {
+      "type": "question",
+      "text": "Qual som te traz boas lembranças na mesma hora?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sensação você associa a um instante de pura paz?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sabor representa felicidade absoluta para você?"
+    },
+    {
+      "type": "question",
+      "text": "Qual ambiente te inspira a respirar fundo e relaxar?"
+    },
+    {
+      "type": "question",
+      "text": "Qual música te dá uma agradável sensação de leveza?"
+    },
+    {
+      "type": "question",
+      "text": "Qual cheiro te traz uma enxurrada de boas memórias?"
+    },
+    {
+      "type": "question",
+      "text": "Qual comida você gostaria de saborear sem pressa hoje?"
+    },
+    {
+      "type": "question",
+      "text": "Qual paisagem te faria sentir gratidão por estar vivo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual som te traria conforto num momento de tristeza?"
+    },
+    {
+      "type": "question",
+      "text": "Qual textura você associa ao calor do lar?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sabor você dividiria com quem você ama?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lugar te faz sentir que pode simplesmente existir?"
+    },
+    {
+      "type": "question",
+      "text": "Qual música te lembra dos seus momentos de pura gratidão?"
+    },
+    {
+      "type": "question",
+      "text": "Qual aroma te faz sentir em harmonia com tudo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual comida você prepararia para celebrar uma conquista?"
+    },
+    {
+      "type": "question",
+      "text": "Qual paisagem te traz uma profunda sensação de paz?"
+    },
+    {
+      "type": "question",
+      "text": "Qual som te faz sentir acolhido e seguro?"
+    },
+    {
+      "type": "question",
+      "text": "Qual textura te conforta no fim de um dia cansativo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sabor te faz reviver uma das suas melhores memórias?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lugar você considera o seu santuário sensorial?"
+    },
+    {
+      "type": "question",
+      "text": "Qual prazer dos sentidos você gostaria de viver mais vezes?"
+    },
+    {
+      "type": "question",
+      "text": "Qual aroma te conecta com a sua versão mais tranquila?"
+    },
+    {
+      "type": "question",
+      "text": "Qual comida te traz a sensação de ser amado?"
+    },
+    {
+      "type": "question",
+      "text": "Qual paisagem te faz sentir uma alegria silenciosa?"
+    },
+    {
+      "type": "question",
+      "text": "Qual som te dá uma sensação reconfortante de lar?"
+    },
+    {
+      "type": "question",
+      "text": "Qual textura você associa a momentos de pura ternura?"
+    }
+  ]
+}

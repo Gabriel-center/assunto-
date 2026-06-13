@@ -1,0 +1,1211 @@
+{
+  "id": "lacos",
+  "theme": "Laços",
+  "explores": "como você se relaciona: amizade, confiança, conflito e lealdade",
+  "color": "#FBDCE2",
+  "textColor": "#6B2438",
+  "accent": "#C45A72",
+  "symbol": "🔗",
+  "cards": [
+    {
+      "type": "question",
+      "text": "O que faz uma amizade durar a vida toda para você?"
+    },
+    {
+      "type": "question",
+      "text": "Como você sabe que pode confiar em alguém?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amigo te conhece melhor do que você mesmo às vezes?"
+    },
+    {
+      "type": "question",
+      "text": "Qual gesto pequeno de um amigo te marcou para sempre?"
+    },
+    {
+      "type": "question",
+      "text": "O que você mais valoriza nas pessoas que escolhe ter por perto?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amizade você gostaria de reativar?"
+    },
+    {
+      "type": "question",
+      "text": "Como você costuma demonstrar que se importa com alguém?"
+    },
+    {
+      "type": "question",
+      "text": "Qual foi a maior prova de lealdade que você já recebeu?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz se sentir verdadeiramente acolhido por um grupo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amigo te ajudou a se tornar quem você é?"
+    },
+    {
+      "type": "question",
+      "text": "O que você faz quando uma amizade começa a esfriar?"
+    },
+    {
+      "type": "question",
+      "text": "Qual conversa com um amigo mudou a sua perspectiva?"
+    },
+    {
+      "type": "question",
+      "text": "O que é uma amizade saudável para você?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amigo você liga primeiro quando algo dá certo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amigo você procura quando algo dá errado?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprende sobre si mesmo nas suas amizades?"
+    },
+    {
+      "type": "question",
+      "text": "Qual foi a amizade mais inesperada que você fez?"
+    },
+    {
+      "type": "question",
+      "text": "O que te aproxima rápido de uma pessoa nova?"
+    },
+    {
+      "type": "question",
+      "text": "O que te afasta na hora de alguém?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amizade você gostaria de cuidar melhor?"
+    },
+    {
+      "type": "question",
+      "text": "Como você lida quando um amigo te decepciona?"
+    },
+    {
+      "type": "question",
+      "text": "Qual foi a maior briga que você já teve com um amigo?"
+    },
+    {
+      "type": "question",
+      "text": "O que você faria para salvar uma amizade importante?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amigo você admira por ser quem é?"
+    },
+    {
+      "type": "question",
+      "text": "O que você nunca toleraria numa amizade?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amizade resistiu à distância na sua vida?"
+    },
+    {
+      "type": "question",
+      "text": "O que faz você se sentir seguro perto de alguém?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amigo te ensinou algo sem perceber?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de agradecer a um amigo e nunca disse?"
+    },
+    {
+      "type": "question",
+      "text": "Qual é a sua maior qualidade como amigo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual é o seu maior defeito como amigo?"
+    },
+    {
+      "type": "question",
+      "text": "O que você espera de uma amizade de verdade?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amigo te faz rir como ninguém?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz perceber que alguém é um amigo de verdade?"
+    },
+    {
+      "type": "question",
+      "text": "Qual foi a reconciliação mais importante da sua vida?"
+    },
+    {
+      "type": "question",
+      "text": "O que você faz quando precisa pedir desculpas a um amigo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amigo você gostaria que estivesse aqui agora?"
+    },
+    {
+      "type": "question",
+      "text": "O que mudou no seu jeito de fazer amizades com o tempo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amizade da sua juventude você mais valoriza?"
+    },
+    {
+      "type": "question",
+      "text": "O que você considera uma traição numa amizade?"
+    },
+    {
+      "type": "question",
+      "text": "Qual foi o melhor conselho que um amigo já te deu?"
+    },
+    {
+      "type": "question",
+      "text": "O que você faz para manter uma amizade viva?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amigo te apoiou num momento que você nunca esquece?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz confiar de novo em alguém depois de uma mágoa?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amizade te surpreendeu pela profundidade?"
+    },
+    {
+      "type": "question",
+      "text": "O que você acha que as pessoas mais valorizam em você?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amigo você gostaria de conhecer melhor?"
+    },
+    {
+      "type": "question",
+      "text": "O que faz um grupo de amigos funcionar bem?"
+    },
+    {
+      "type": "question",
+      "text": "Qual foi a despedida mais difícil de um amigo?"
+    },
+    {
+      "type": "question",
+      "text": "O que você daria para reencontrar um amigo perdido?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amigo te inspira a ser melhor?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu sobre confiança ao longo da vida?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amizade te ensinou a perdoar?"
+    },
+    {
+      "type": "question",
+      "text": "O que você acha mais difícil de falar com seus amigos?"
+    },
+    {
+      "type": "question",
+      "text": "Qual foi a maior demonstração de carinho que você recebeu de um amigo?"
+    },
+    {
+      "type": "question",
+      "text": "O que você faz quando um amigo está passando por um momento difícil?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amigo conhece os seus maiores segredos?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir parte de algo maior num grupo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amizade você considera uma família que você escolheu?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria que seus amigos soubessem sobre você?"
+    },
+    {
+      "type": "question",
+      "text": "Complete: 'Um bom amigo, para mim, é alguém que...'"
+    },
+    {
+      "type": "question",
+      "text": "Complete: 'Eu confio em alguém quando...'"
+    },
+    {
+      "type": "question",
+      "text": "Complete: 'A amizade que mais me marcou foi...'"
+    },
+    {
+      "type": "question",
+      "text": "Complete: 'Eu me afasto de uma amizade quando...'"
+    },
+    {
+      "type": "question",
+      "text": "Complete: 'O que eu mais valorizo num amigo é...'"
+    },
+    {
+      "type": "question",
+      "text": "Complete: 'Eu sou o tipo de amigo que...'"
+    },
+    {
+      "type": "question",
+      "text": "Complete: 'A última vez que um amigo me surpreendeu foi...'"
+    },
+    {
+      "type": "question",
+      "text": "Complete: 'Eu nunca contei a um amigo que...'"
+    },
+    {
+      "type": "question",
+      "text": "Complete: 'Para mim, lealdade significa...'"
+    },
+    {
+      "type": "question",
+      "text": "Complete: 'O amigo de quem mais sinto falta é...'"
+    },
+    {
+      "type": "question",
+      "text": "Qual qualidade você admira em alguém deste grupo?"
+    },
+    {
+      "type": "question",
+      "text": "O que te aproximou da pessoa ao seu lado?"
+    },
+    {
+      "type": "question",
+      "text": "Qual foi o melhor momento que você viveu com alguém daqui?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de agradecer a alguém deste grupo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual história em comum você nunca cansa de relembrar?"
+    },
+    {
+      "type": "question",
+      "text": "O que você admira na forma como alguém daqui trata os outros?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amigo deste grupo te entende sem palavras?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu com alguém que está aqui?"
+    },
+    {
+      "type": "question",
+      "text": "Qual momento de apoio você recebeu de alguém deste grupo?"
+    },
+    {
+      "type": "question",
+      "text": "O que faz a amizade de vocês ser especial?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amizade você sente que não cuidou como deveria?"
+    },
+    {
+      "type": "question",
+      "text": "O que você teme em relação a perder amigos com o tempo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amigo te aceitou exatamente como você é?"
+    },
+    {
+      "type": "question",
+      "text": "O que você faz quando discorda profundamente de um amigo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amizade te ajudou a superar uma fase difícil?"
+    },
+    {
+      "type": "question",
+      "text": "O que você acha que afasta as pessoas umas das outras hoje em dia?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amigo você gostaria de pedir perdão?"
+    },
+    {
+      "type": "question",
+      "text": "O que significa estar presente para alguém, na sua visão?"
+    },
+    {
+      "type": "question",
+      "text": "Qual foi a amizade mais curta que mais te marcou?"
+    },
+    {
+      "type": "question",
+      "text": "O que você procura num amigo que talvez não saiba pedir?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amizade te mostrou um lado novo de você mesmo?"
+    },
+    {
+      "type": "question",
+      "text": "O que você faz para se reconciliar depois de uma briga?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amigo é o seu porto seguro?"
+    },
+    {
+      "type": "question",
+      "text": "O que você acha que dá a um amigo o direito de ser sincero com você?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amizade você levaria para qualquer fase da vida?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir genuinamente cuidado por alguém?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amigo te faz sentir que pode ser você mesmo?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de melhorar como amigo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual foi a maior lição que uma amizade te deu?"
+    },
+    {
+      "type": "question",
+      "text": "O que você acha que as amizades mais profundas têm em comum?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amigo você gostaria de reencontrar daqui a dez anos?"
+    },
+    {
+      "type": "question",
+      "text": "O que você faria por um amigo sem pensar duas vezes?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amizade te ensinou sobre os seus próprios limites?"
+    },
+    {
+      "type": "question",
+      "text": "O que você admira nas pessoas que sabem fazer amigos com facilidade?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amigo te conhece desde antes de você ser quem é hoje?"
+    },
+    {
+      "type": "question",
+      "text": "O que você sente quando reencontra um amigo antigo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amizade você gostaria de transformar em algo ainda mais próximo?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz manter contato com alguém por anos?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amigo você sente que merece mais do seu tempo?"
+    },
+    {
+      "type": "question",
+      "text": "O que você acha que um amigo vê em você que você não vê?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amizade te trouxe mais alegria neste último ano?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria que durasse para sempre nas suas amizades?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amigo te ajudou a tomar uma decisão importante?"
+    },
+    {
+      "type": "question",
+      "text": "O que você faz quando sente que está sendo um mau amigo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amizade você gostaria de honrar de alguma forma?"
+    },
+    {
+      "type": "question",
+      "text": "O que significa fidelidade numa amizade para você?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amigo te mostrou um tipo de amor diferente?"
+    },
+    {
+      "type": "question",
+      "text": "O que você sente falta em amizades que se distanciaram?"
+    },
+    {
+      "type": "question",
+      "text": "Qual foi a amizade que mais te transformou como pessoa?"
+    },
+    {
+      "type": "question",
+      "text": "O que você valoriza num amigo nos momentos difíceis?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amigo você gostaria de ter por perto na velhice?"
+    },
+    {
+      "type": "question",
+      "text": "O que faz alguém deixar de ser conhecido e virar amigo de verdade?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amizade te ensinou a ouvir melhor?"
+    },
+    {
+      "type": "question",
+      "text": "O que você acha que os seus amigos diriam sobre você?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amigo te faz sentir orgulho de ter por perto?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de viver com seus amigos antes de envelhecer?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amizade te trouxe a maior surpresa boa da vida?"
+    },
+    {
+      "type": "question",
+      "text": "O que você acha que torna uma amizade inquebrável?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amigo te ajudou a acreditar em você mesmo?"
+    },
+    {
+      "type": "question",
+      "text": "O que você faz para mostrar gratidão aos seus amigos?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amizade você considera a base da sua vida social?"
+    },
+    {
+      "type": "question",
+      "text": "O que você teme dizer aos seus amigos mais próximos?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amigo te deu o abraço que você mais precisava?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu sobre amizade observando os outros?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amizade te fez rever um preconceito?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria que as pessoas entendessem sobre o seu jeito de ser amigo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amigo te conhece em todas as suas versões?"
+    },
+    {
+      "type": "question",
+      "text": "O que faz você confiar um segredo a alguém?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amizade resistiu a um grande desentendimento?"
+    },
+    {
+      "type": "question",
+      "text": "O que você sente quando um amigo confia em você?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amigo você admira pela forma como cuida das pessoas?"
+    },
+    {
+      "type": "question",
+      "text": "O que significa amizade verdadeira na sua experiência?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amigo te fez companhia num momento solitário?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de fazer mais com seus amigos?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amizade te ensinou a ser mais paciente?"
+    },
+    {
+      "type": "question",
+      "text": "O que você acha que mantém um grupo unido por anos?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amigo te ajudou sem você nem precisar pedir?"
+    },
+    {
+      "type": "question",
+      "text": "O que você considera o maior presente de uma amizade?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amizade você gostaria de eternizar de alguma forma?"
+    },
+    {
+      "type": "question",
+      "text": "O que você sente quando pensa nos amigos que já partiram?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amigo merece um agradecimento que você ainda não fez?"
+    },
+    {
+      "type": "question",
+      "text": "O que você faz para ser um amigo mais presente?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amizade te ensinou a confiar de novo?"
+    },
+    {
+      "type": "question",
+      "text": "O que você acha que falta nas amizades modernas?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amigo te aceita nos seus piores dias?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de reconstruir numa amizade perdida?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amizade te trouxe paz em meio ao caos?"
+    },
+    {
+      "type": "question",
+      "text": "O que você acha que os amigos enxergam de melhor em você?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amigo você gostaria de levar numa viagem dos sonhos?"
+    },
+    {
+      "type": "question",
+      "text": "O que faz você sentir que vale a pena investir numa amizade?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amizade te marcou pela generosidade?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu sobre dar e receber numa amizade?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amigo te ajudou a ver a vida de outro jeito?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria que nunca mudasse nas suas amizades?"
+    },
+    {
+      "type": "question",
+      "text": "Qual foi a amizade mais leve e gostosa que você já teve?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir que pertence de verdade a um grupo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amigo te ensinou o valor da presença silenciosa?"
+    },
+    {
+      "type": "question",
+      "text": "O que você daria para um amigo que está sofrendo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amizade você quer cultivar com mais carinho a partir de agora?"
+    },
+    {
+      "type": "question",
+      "text": "O que faz uma reconciliação valer a pena para você?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amigo te mostrou que vale a pena confiar nas pessoas?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de aprender com seus amigos?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amizade te deu o melhor conselho da sua vida?"
+    },
+    {
+      "type": "question",
+      "text": "O que você acha que faz das amizades de infância tão especiais?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amigo te acompanhou nas maiores mudanças da sua vida?"
+    },
+    {
+      "type": "question",
+      "text": "O que você sente quando um amigo se afasta sem explicação?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amizade te ajudou a se sentir menos sozinho?"
+    },
+    {
+      "type": "question",
+      "text": "O que você acha que torna alguém digno da sua confiança total?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amigo você gostaria de surpreender com um gesto de carinho?"
+    },
+    {
+      "type": "question",
+      "text": "O que você levaria de cada amizade importante da sua vida?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amizade você sente que foi um presente do destino?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de dizer aos seus amigos antes que o tempo passe?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amigo te ensinou a importância de pedir ajuda?"
+    },
+    {
+      "type": "question",
+      "text": "O que você faz quando sente saudade de um amigo distante?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amizade te trouxe as melhores risadas da sua vida?"
+    },
+    {
+      "type": "question",
+      "text": "O que você acredita que mantém viva uma amizade à distância?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amigo te conhece tão bem que adivinha o que você sente?"
+    },
+    {
+      "type": "question",
+      "text": "O que você admira na forma como alguém faz amizades?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amizade te ensinou a confiar no seu próprio julgamento?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de retribuir a um amigo especial?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amigo te ajudou a atravessar o seu pior momento?"
+    },
+    {
+      "type": "question",
+      "text": "O que você acha que faz alguém valer uma amizade para a vida toda?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amigo te ensinou a ser mais generoso?"
+    },
+    {
+      "type": "question",
+      "text": "O que você sente quando reencontra alguém que marcou sua vida?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amizade te fez companhia numa fase de mudança?"
+    },
+    {
+      "type": "question",
+      "text": "O que você acha que faz duas pessoas muito diferentes virarem amigas?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amigo te puxa para cima quando você está para baixo?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de ter dito a um amigo que se afastou?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amizade te ensinou a respeitar o tempo do outro?"
+    },
+    {
+      "type": "question",
+      "text": "O que faz você se sentir escolhido por um amigo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amigo te mostrou um mundo que você não conhecia?"
+    },
+    {
+      "type": "question",
+      "text": "O que você admira na lealdade de alguém próximo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amizade te ajudou a entender melhor as pessoas?"
+    },
+    {
+      "type": "question",
+      "text": "O que você faz quando um amigo precisa de espaço?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amigo te faz sentir que pode contar com ele sempre?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu sobre limites nas suas amizades?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amizade te ensinou a dividir momentos difíceis?"
+    },
+    {
+      "type": "question",
+      "text": "O que faz você abrir o coração para alguém?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amigo te ajudou a rir de você mesmo?"
+    },
+    {
+      "type": "question",
+      "text": "O que você valoriza nas conversas longas com amigos?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amizade te ensinou o valor de simplesmente estar junto?"
+    },
+    {
+      "type": "question",
+      "text": "O que você sente quando um amigo se orgulha de você?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amigo te lembra de quem você foi um dia?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de fazer para surpreender um amigo querido?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amizade te ensinou a celebrar as vitórias dos outros?"
+    },
+    {
+      "type": "question",
+      "text": "O que faz você confiar a alguém os seus medos?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amigo te trouxe paz num momento de tempestade?"
+    },
+    {
+      "type": "question",
+      "text": "O que você acha que define a amizade entre vocês deste grupo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amizade te ensinou a perdoar mais rápido?"
+    },
+    {
+      "type": "question",
+      "text": "O que você sente quando ajuda um amigo a superar algo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amigo te mostrou o significado de estar presente?"
+    },
+    {
+      "type": "question",
+      "text": "O que faz você manter alguém por perto apesar das diferenças?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amizade te ensinou a pedir desculpas com sinceridade?"
+    },
+    {
+      "type": "question",
+      "text": "O que você admira na forma como alguém te trata?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amigo te fez sentir parte de uma segunda família?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de reviver com um amigo de longa data?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amizade te ensinou a confiar nas suas escolhas?"
+    },
+    {
+      "type": "question",
+      "text": "O que faz você se sentir valorizado por alguém?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amigo te apoiou quando ninguém mais acreditou?"
+    },
+    {
+      "type": "question",
+      "text": "O que você acha que faz uma amizade resistir ao tempo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amizade te ensinou a importância de ouvir de verdade?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria que um amigo soubesse sobre o quanto importa?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amigo te ajudou a enxergar uma saída que você não via?"
+    },
+    {
+      "type": "question",
+      "text": "O que faz você se abrir com uma pessoa nova?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amizade te ensinou a aceitar ajuda?"
+    },
+    {
+      "type": "question",
+      "text": "O que você sente quando um amigo confia um segredo a você?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amigo te lembra que você não está sozinho?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de retribuir a quem sempre esteve por perto?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amizade te ensinou a ser mais paciente com as pessoas?"
+    },
+    {
+      "type": "question",
+      "text": "O que faz você sentir que pode ser totalmente sincero com alguém?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amigo te ensinou que vulnerabilidade aproxima as pessoas?"
+    },
+    {
+      "type": "question",
+      "text": "O que você acha que faz uma amizade ser inesquecível?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amizade te ajudou a crescer sem nem perceber?"
+    },
+    {
+      "type": "question",
+      "text": "O que você sente quando um amigo te escolhe nos momentos importantes?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amigo te mostrou um tipo de carinho que você não conhecia?"
+    },
+    {
+      "type": "question",
+      "text": "O que faz você querer estar presente na vida de alguém?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amizade te ensinou a valorizar os pequenos gestos?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de dizer a um amigo que mora longe?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amigo te ajudou a se reencontrar depois de uma perda?"
+    },
+    {
+      "type": "question",
+      "text": "O que você acha que torna uma amizade rara e preciosa?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amizade te ensinou a dar sem esperar nada em troca?"
+    },
+    {
+      "type": "question",
+      "text": "O que faz você sentir orgulho de ter certos amigos?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amigo te ensinou a confiar de novo nas pessoas?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de celebrar com seus amigos mais próximos?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amizade te trouxe leveza num período pesado?"
+    },
+    {
+      "type": "question",
+      "text": "O que você admira na forma como um amigo encara a vida?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amigo te fez sentir compreendido sem julgamento?"
+    },
+    {
+      "type": "question",
+      "text": "O que faz você manter uma amizade mesmo com a distância?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amizade te ensinou a importância de estar disponível?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de agradecer a quem te acompanhou nas dificuldades?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amigo te ajudou a acreditar num futuro melhor?"
+    },
+    {
+      "type": "question",
+      "text": "O que você acha que faz alguém ser um amigo para a vida toda?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amizade te ensinou a perdoar a si mesmo?"
+    },
+    {
+      "type": "question",
+      "text": "O que faz você sentir que uma amizade é verdadeira?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amigo te mostrou que a presença vale mais que palavras?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de construir com seus amigos no futuro?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amizade te ajudou a se aceitar como você é?"
+    },
+    {
+      "type": "question",
+      "text": "O que você sente quando faz um novo amigo na vida adulta?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amigo te ensinou a não desistir das pessoas?"
+    },
+    {
+      "type": "question",
+      "text": "O que faz você confiar plenamente em alguém?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amizade te trouxe as conversas mais sinceras da sua vida?"
+    },
+    {
+      "type": "question",
+      "text": "O que você admira na maneira como um amigo cuida de quem ama?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amigo te ajudou a enxergar o seu próprio valor?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de reviver de uma amizade especial?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amizade te ensinou a importância de pedir ajuda sem vergonha?"
+    },
+    {
+      "type": "question",
+      "text": "O que faz você se sentir em casa perto de certos amigos?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amigo te acompanhou nas decisões mais difíceis?"
+    },
+    {
+      "type": "question",
+      "text": "O que você acha que mantém uma amizade saudável por anos?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amizade te ensinou a celebrar as diferenças?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de dizer a um amigo que sempre te apoiou?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amigo te trouxe conforto sem precisar de palavras?"
+    },
+    {
+      "type": "question",
+      "text": "O que faz você querer cuidar de uma amizade?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amizade te ensinou que confiança se constrói aos poucos?"
+    },
+    {
+      "type": "question",
+      "text": "O que você sente quando um amigo te entende num olhar?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amigo te mostrou que vale a pena se importar?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de fazer para honrar uma amizade antiga?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amizade te ajudou a atravessar uma das suas piores fases?"
+    },
+    {
+      "type": "question",
+      "text": "O que você acha que torna uma amizade leve e duradoura?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amigo te ensinou a ser mais presente com quem você ama?"
+    },
+    {
+      "type": "question",
+      "text": "O que faz você sentir gratidão por certas pessoas na sua vida?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amizade te mostrou um lado bom da humanidade?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de aprender com a forma de amar dos seus amigos?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amigo te ajudou a se reerguer quando você caiu?"
+    },
+    {
+      "type": "question",
+      "text": "O que você acha que faz uma amizade valer cada esforço?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amizade te ensinou a confiar no seu coração?"
+    },
+    {
+      "type": "question",
+      "text": "O que faz você querer ser um amigo melhor a cada dia?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amigo te trouxe a sensação de pertencer a algum lugar?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de eternizar das suas melhores amizades?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amizade te ensinou que o tempo fortalece o que é verdadeiro?"
+    },
+    {
+      "type": "question",
+      "text": "O que você sente quando percebe que tem amigos para a vida toda?"
+    }
+  ]
+}

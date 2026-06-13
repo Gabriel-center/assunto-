@@ -1,0 +1,1211 @@
+{
+  "id": "encruzilhadas",
+  "theme": "Encruzilhadas",
+  "explores": "escolhas, arrependimentos, lições e crescimento",
+  "color": "#D5E3F0",
+  "textColor": "#234763",
+  "accent": "#5A82A8",
+  "symbol": "🧭",
+  "cards": [
+    {
+      "type": "question",
+      "text": "Qual decisão mudou completamente o rumo da sua vida?"
+    },
+    {
+      "type": "question",
+      "text": "Qual escolha você mais se orgulha de ter feito?"
+    },
+    {
+      "type": "question",
+      "text": "O que você faria diferente se pudesse voltar atrás?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lição você só aprendeu errando?"
+    },
+    {
+      "type": "question",
+      "text": "Qual caminho você não seguiu e ainda pensa nele?"
+    },
+    {
+      "type": "question",
+      "text": "O que te ajudou a tomar a decisão mais difícil da sua vida?"
+    },
+    {
+      "type": "question",
+      "text": "Qual escolha pareceu pequena mas mudou tudo?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu com o seu maior erro?"
+    },
+    {
+      "type": "question",
+      "text": "Qual decisão você adiou tempo demais?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz saber que está na hora de mudar?"
+    },
+    {
+      "type": "question",
+      "text": "Qual virada de chave você viveu nos últimos anos?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de ter feito com mais coragem?"
+    },
+    {
+      "type": "question",
+      "text": "Qual escolha te tirou da zona de conforto?"
+    },
+    {
+      "type": "question",
+      "text": "O que te ensinou mais: um acerto ou um fracasso?"
+    },
+    {
+      "type": "question",
+      "text": "Qual decisão você tomou ouvindo o coração?"
+    },
+    {
+      "type": "question",
+      "text": "O que você descobriu sobre si numa grande mudança?"
+    },
+    {
+      "type": "question",
+      "text": "Qual encruzilhada da sua vida você lembra com nitidez?"
+    },
+    {
+      "type": "question",
+      "text": "O que te deu coragem para recomeçar?"
+    },
+    {
+      "type": "question",
+      "text": "Qual escolha você fez por medo e hoje questiona?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu sobre seguir em frente?"
+    },
+    {
+      "type": "question",
+      "text": "Qual decisão te transformou na pessoa que você é?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz confiar nas suas próprias escolhas?"
+    },
+    {
+      "type": "question",
+      "text": "Qual mudança te assustou mas valeu a pena?"
+    },
+    {
+      "type": "question",
+      "text": "O que você diria a alguém diante de uma decisão difícil?"
+    },
+    {
+      "type": "question",
+      "text": "Qual caminho você escolheu mesmo contra a opinião de todos?"
+    },
+    {
+      "type": "question",
+      "text": "O que te ensinou a aceitar que nem tudo dá certo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual fracasso te abriu uma porta inesperada?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu sobre paciência ao longo da vida?"
+    },
+    {
+      "type": "question",
+      "text": "Qual escolha te fez crescer mais rápido?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz reconhecer que mudou de verdade?"
+    },
+    {
+      "type": "question",
+      "text": "Qual decisão você gostaria de ter tomado mais cedo?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu a soltar com o tempo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual virada na sua vida você não esperava?"
+    },
+    {
+      "type": "question",
+      "text": "O que te ensinou que recomeçar é possível?"
+    },
+    {
+      "type": "question",
+      "text": "Qual escolha te deu mais liberdade?"
+    },
+    {
+      "type": "question",
+      "text": "O que você descobriu sobre coragem nos momentos decisivos?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lição da vida você levou tempo demais para entender?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz acreditar que vale a pena arriscar?"
+    },
+    {
+      "type": "question",
+      "text": "Qual decisão te trouxe mais paz do que você imaginava?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu sobre confiar no processo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual caminho difícil te levou a um lugar melhor?"
+    },
+    {
+      "type": "question",
+      "text": "O que te ensinou a perdoar os seus próprios erros?"
+    },
+    {
+      "type": "question",
+      "text": "Qual escolha te ajudou a se conhecer melhor?"
+    },
+    {
+      "type": "question",
+      "text": "O que você faria se não tivesse medo de errar?"
+    },
+    {
+      "type": "question",
+      "text": "Qual mudança te ensinou a ser mais flexível?"
+    },
+    {
+      "type": "question",
+      "text": "O que te deu forças para deixar algo para trás?"
+    },
+    {
+      "type": "question",
+      "text": "Qual decisão te fez mais maduro?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu observando as escolhas dos outros?"
+    },
+    {
+      "type": "question",
+      "text": "Qual virada de vida te surpreendeu pelo lado bom?"
+    },
+    {
+      "type": "question",
+      "text": "O que te ensinou que mudar de ideia também é crescer?"
+    },
+    {
+      "type": "question",
+      "text": "Complete: 'A decisão que mudou minha vida foi...'"
+    },
+    {
+      "type": "question",
+      "text": "Complete: 'O que aprendi com meu maior erro foi...'"
+    },
+    {
+      "type": "question",
+      "text": "Complete: 'Se eu pudesse voltar atrás, eu...'"
+    },
+    {
+      "type": "question",
+      "text": "Complete: 'A mudança que mais me transformou foi...'"
+    },
+    {
+      "type": "question",
+      "text": "Complete: 'O caminho que não segui ainda me faz pensar em...'"
+    },
+    {
+      "type": "question",
+      "text": "Complete: 'A lição que demorei a aprender foi...'"
+    },
+    {
+      "type": "question",
+      "text": "Complete: 'A escolha de que mais me orgulho é...'"
+    },
+    {
+      "type": "question",
+      "text": "Complete: 'Eu cresci de verdade quando...'"
+    },
+    {
+      "type": "question",
+      "text": "Complete: 'A virada na minha vida aconteceu quando...'"
+    },
+    {
+      "type": "question",
+      "text": "Complete: 'Eu aprendi a soltar...'"
+    },
+    {
+      "type": "question",
+      "text": "Qual arrependimento te ensinou algo valioso?"
+    },
+    {
+      "type": "question",
+      "text": "O que você faria com mais sabedoria hoje?"
+    },
+    {
+      "type": "question",
+      "text": "Qual escolha te aproximou de quem você queria ser?"
+    },
+    {
+      "type": "question",
+      "text": "O que te ajudou a superar uma decisão mal tomada?"
+    },
+    {
+      "type": "question",
+      "text": "Qual mudança te forçou a crescer de repente?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu a valorizar depois de perder?"
+    },
+    {
+      "type": "question",
+      "text": "Qual decisão te deu a maior sensação de alívio?"
+    },
+    {
+      "type": "question",
+      "text": "O que te ensinou que às vezes desistir é coragem?"
+    },
+    {
+      "type": "question",
+      "text": "Qual caminho você escolheu por amor a alguém?"
+    },
+    {
+      "type": "question",
+      "text": "O que você descobriu sobre prioridades numa grande escolha?"
+    },
+    {
+      "type": "question",
+      "text": "Qual erro te ensinou a ser mais gentil com você mesmo?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz olhar para o passado com gratidão?"
+    },
+    {
+      "type": "question",
+      "text": "Qual decisão te custou caro mas valeu a pena?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu a respeitar nas suas próprias dúvidas?"
+    },
+    {
+      "type": "question",
+      "text": "Qual virada te ensinou a recomeçar do zero?"
+    },
+    {
+      "type": "question",
+      "text": "O que te deu coragem de dizer não a algo que parecia certo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual escolha você fez pensando no seu futuro?"
+    },
+    {
+      "type": "question",
+      "text": "O que te ensinou a confiar mais no tempo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual mudança te ajudou a se reconectar com você mesmo?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu sobre arrependimentos ao longo da vida?"
+    },
+    {
+      "type": "question",
+      "text": "Qual decisão te ensinou a ouvir a sua intuição?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz perceber que cresceu desde uma época difícil?"
+    },
+    {
+      "type": "question",
+      "text": "Qual caminho te ensinou que errar faz parte de evoluir?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de ter entendido mais cedo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual escolha te trouxe a maior transformação interior?"
+    },
+    {
+      "type": "question",
+      "text": "O que te ensinou que mudar de rumo não é fracasso?"
+    },
+    {
+      "type": "question",
+      "text": "Qual decisão você defenderia mesmo sabendo das consequências?"
+    },
+    {
+      "type": "question",
+      "text": "O que te ajudou a aceitar uma escolha que não deu certo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual virada de vida te trouxe um novo propósito?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu sobre recomeços nos últimos anos?"
+    },
+    {
+      "type": "question",
+      "text": "Qual erro te ensinou a importância de pedir ajuda?"
+    },
+    {
+      "type": "question",
+      "text": "O que te deu forças para tomar uma decisão impopular?"
+    },
+    {
+      "type": "question",
+      "text": "Qual escolha te aproximou da sua verdade?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu sobre você mesmo numa crise?"
+    },
+    {
+      "type": "question",
+      "text": "Qual decisão te ensinou a confiar nas suas capacidades?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz acreditar que toda escolha ensina algo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual caminho te mostrou um lado de você que você não conhecia?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu a deixar para trás sem culpa?"
+    },
+    {
+      "type": "question",
+      "text": "Qual mudança te trouxe mais clareza sobre o que importa?"
+    },
+    {
+      "type": "question",
+      "text": "O que te ensinou que crescer às vezes dói?"
+    },
+    {
+      "type": "question",
+      "text": "Qual decisão te fez sentir orgulho de quem você se tornou?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu sobre persistência depois de uma queda?"
+    },
+    {
+      "type": "question",
+      "text": "Qual escolha te ensinou a valorizar o presente?"
+    },
+    {
+      "type": "question",
+      "text": "O que te deu coragem de assumir um risco?"
+    },
+    {
+      "type": "question",
+      "text": "Qual virada te ensinou que o impossível pode mudar?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de dizer a si mesmo de antes de uma grande decisão?"
+    },
+    {
+      "type": "question",
+      "text": "Qual erro te tornou uma pessoa mais sábia?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz confiar que as escolhas certas existem para você?"
+    },
+    {
+      "type": "question",
+      "text": "Qual caminho difícil te ensinou a sua maior lição?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu sobre aceitar o que não pode mudar?"
+    },
+    {
+      "type": "question",
+      "text": "Qual decisão te aproximou dos seus sonhos?"
+    },
+    {
+      "type": "question",
+      "text": "O que te ensinou que mudar de opinião é sinal de maturidade?"
+    },
+    {
+      "type": "question",
+      "text": "Qual escolha te deu uma nova perspectiva sobre a vida?"
+    },
+    {
+      "type": "question",
+      "text": "O que você faria se confiasse totalmente no seu julgamento?"
+    },
+    {
+      "type": "question",
+      "text": "Qual mudança te ensinou a recomeçar com mais sabedoria?"
+    },
+    {
+      "type": "question",
+      "text": "O que te deu forças para encarar uma decisão que adiava?"
+    },
+    {
+      "type": "question",
+      "text": "Qual virada de vida te ensinou a ser mais resiliente?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu sobre o valor das segundas chances?"
+    },
+    {
+      "type": "question",
+      "text": "Qual decisão te ensinou a confiar em quem você ama?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz perceber o quanto você amadureceu?"
+    },
+    {
+      "type": "question",
+      "text": "Qual caminho te ensinou que crescer é um processo sem fim?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de agradecer a uma escolha difícil?"
+    },
+    {
+      "type": "question",
+      "text": "Qual erro te ensinou a importância da humildade?"
+    },
+    {
+      "type": "question",
+      "text": "O que te deu coragem de mudar quando tudo parecia estável?"
+    },
+    {
+      "type": "question",
+      "text": "Qual escolha te trouxe a maior paz com o seu passado?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu sobre seguir em frente após uma decepção?"
+    },
+    {
+      "type": "question",
+      "text": "Qual decisão te ensinou a confiar no desconhecido?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz acreditar que sempre há um próximo passo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual virada te ensinou a reinventar a sua vida?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de ter coragem de decidir agora?"
+    },
+    {
+      "type": "question",
+      "text": "Qual caminho te ensinou que a vida raramente é linear?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu sobre a sua força nos momentos de mudança?"
+    },
+    {
+      "type": "question",
+      "text": "Qual escolha te ensinou que o medo nem sempre tem razão?"
+    },
+    {
+      "type": "question",
+      "text": "O que te deu clareza para tomar uma decisão importante?"
+    },
+    {
+      "type": "question",
+      "text": "Qual decisão te transformou de uma forma que você não esperava?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu sobre recomeçar quando tudo parecia perdido?"
+    },
+    {
+      "type": "question",
+      "text": "Qual virada te ensinou a confiar mais em si mesmo?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz olhar para os seus erros com mais compaixão?"
+    },
+    {
+      "type": "question",
+      "text": "Qual caminho te aproximou de quem você sempre quis ser?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu sobre escolhas ao observar a sua trajetória?"
+    },
+    {
+      "type": "question",
+      "text": "Qual decisão te ensinou a importância de agir no momento certo?"
+    },
+    {
+      "type": "question",
+      "text": "O que te deu coragem de seguir um sonho apesar das dúvidas?"
+    },
+    {
+      "type": "question",
+      "text": "Qual mudança te ensinou a abraçar o desconhecido?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de ter dito a si mesmo num momento de hesitação?"
+    },
+    {
+      "type": "question",
+      "text": "Qual escolha te ensinou que crescer exige deixar coisas para trás?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz confiar que as suas decisões te levaram ao lugar certo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual virada de vida te trouxe a maior lição de resiliência?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu sobre aceitar as consequências das suas escolhas?"
+    },
+    {
+      "type": "question",
+      "text": "Qual caminho te ensinou que cada fase tem o seu propósito?"
+    },
+    {
+      "type": "question",
+      "text": "O que te deu forças para mudar mesmo com medo do desconhecido?"
+    },
+    {
+      "type": "question",
+      "text": "Qual decisão te ensinou a valorizar a sua própria coragem?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu sobre confiar no futuro depois de tropeçar?"
+    },
+    {
+      "type": "question",
+      "text": "Qual escolha te ensinou a importância de seguir os seus valores?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz perceber que cada erro te trouxe um aprendizado?"
+    },
+    {
+      "type": "question",
+      "text": "Qual virada te ensinou a recomeçar com o coração aberto?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de ensinar a alguém sobre tomar decisões?"
+    },
+    {
+      "type": "question",
+      "text": "Qual caminho difícil se revelou a melhor escolha da sua vida?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu sobre a importância de seguir o seu próprio ritmo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual decisão te ensinou que crescer é também se despedir?"
+    },
+    {
+      "type": "question",
+      "text": "O que te deu coragem de virar uma página da sua vida?"
+    },
+    {
+      "type": "question",
+      "text": "Qual mudança te ensinou a confiar no processo de recomeçar?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu sobre escolher a si mesmo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual escolha te trouxe a maior transformação que você já viveu?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz acreditar que ainda há muitas viradas por vir?"
+    },
+    {
+      "type": "question",
+      "text": "Qual caminho te ensinou que toda decisão molda quem você é?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de fazer diferente daqui para frente?"
+    },
+    {
+      "type": "question",
+      "text": "Qual virada de vida você ainda está aprendendo a entender?"
+    },
+    {
+      "type": "question",
+      "text": "O que te ensinou que crescer é abraçar quem você está se tornando?"
+    },
+    {
+      "type": "question",
+      "text": "Qual reviravolta te ensinou a confiar no inesperado?"
+    },
+    {
+      "type": "question",
+      "text": "O que você descobriu sobre prioridades depois de uma grande decisão?"
+    },
+    {
+      "type": "question",
+      "text": "Qual escolha financeira mudou a sua perspectiva de vida?"
+    },
+    {
+      "type": "question",
+      "text": "O que te ensinou a valorizar a estabilidade?"
+    },
+    {
+      "type": "question",
+      "text": "Qual risco você correu que valeu cada incerteza?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu ao recusar uma oportunidade?"
+    },
+    {
+      "type": "question",
+      "text": "Qual decisão sobre onde morar marcou a sua trajetória?"
+    },
+    {
+      "type": "question",
+      "text": "O que te ensinou que esperar também é uma escolha?"
+    },
+    {
+      "type": "question",
+      "text": "Qual mudança de carreira você considerou ou fez?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu sobre dizer sim na hora certa?"
+    },
+    {
+      "type": "question",
+      "text": "Qual ponto sem volta da sua vida você reconhece hoje?"
+    },
+    {
+      "type": "question",
+      "text": "O que te ensinou a importância de escutar antes de decidir?"
+    },
+    {
+      "type": "question",
+      "text": "Qual escolha você fez para preservar a sua saúde?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu sobre coragem ao mudar de cidade ou país?"
+    },
+    {
+      "type": "question",
+      "text": "Qual decisão te ensinou a confiar mais nas pessoas certas?"
+    },
+    {
+      "type": "question",
+      "text": "O que você descobriu ao seguir um caminho menos óbvio?"
+    },
+    {
+      "type": "question",
+      "text": "Qual encruzilhada te fez questionar tudo o que você queria?"
+    },
+    {
+      "type": "question",
+      "text": "O que te ensinou que mudar de planos não é fracasso?"
+    },
+    {
+      "type": "question",
+      "text": "Qual escolha você fez por princípio, mesmo difícil?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu sobre o peso de decidir por outros?"
+    },
+    {
+      "type": "question",
+      "text": "Qual momento te obrigou a crescer mais rápido do que esperava?"
+    },
+    {
+      "type": "question",
+      "text": "O que te ensinou a aceitar caminhos diferentes do planejado?"
+    },
+    {
+      "type": "question",
+      "text": "Qual decisão te aproximou da vida que você queria viver?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu ao desistir de algo que não te servia mais?"
+    },
+    {
+      "type": "question",
+      "text": "Qual escolha te ensinou que nem tudo precisa de resposta imediata?"
+    },
+    {
+      "type": "question",
+      "text": "O que te deu clareza num momento de total confusão?"
+    },
+    {
+      "type": "question",
+      "text": "Qual virada te ensinou que recomeçar tem o seu próprio tempo?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu sobre confiar no seu próprio caminho?"
+    },
+    {
+      "type": "question",
+      "text": "Qual decisão te ensinou a equilibrar razão e emoção?"
+    },
+    {
+      "type": "question",
+      "text": "O que te fez perceber que estava pronto para uma mudança?"
+    },
+    {
+      "type": "question",
+      "text": "Qual escolha te ensinou o valor de seguir os seus instintos?"
+    },
+    {
+      "type": "question",
+      "text": "O que você descobriu ao tomar uma decisão sozinho?"
+    },
+    {
+      "type": "question",
+      "text": "Qual momento te ensinou que adiar pode custar caro?"
+    },
+    {
+      "type": "question",
+      "text": "O que te deu coragem de encerrar um ciclo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual mudança te ensinou a abraçar o novo com leveza?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu sobre escolhas observando seus pais?"
+    },
+    {
+      "type": "question",
+      "text": "Qual decisão te ensinou a importância de ter um plano?"
+    },
+    {
+      "type": "question",
+      "text": "O que te fez confiar que você sabia o que estava fazendo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual escolha te ensinou a lidar com a opinião dos outros?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu ao seguir uma intuição sem provas?"
+    },
+    {
+      "type": "question",
+      "text": "Qual virada de vida te ensinou a se reinventar?"
+    },
+    {
+      "type": "question",
+      "text": "O que te ensinou a não temer recomeços tardios?"
+    },
+    {
+      "type": "question",
+      "text": "Qual decisão te trouxe orgulho mesmo sendo arriscada?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu sobre limites ao fazer uma escolha difícil?"
+    },
+    {
+      "type": "question",
+      "text": "Qual escolha te ensinou que crescer envolve perdas?"
+    },
+    {
+      "type": "question",
+      "text": "O que te deu segurança para enfrentar o desconhecido?"
+    },
+    {
+      "type": "question",
+      "text": "Qual momento te ensinou que toda fase tem um propósito?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu ao confiar numa mudança radical?"
+    },
+    {
+      "type": "question",
+      "text": "Qual decisão te ensinou a valorizar o que realmente importa?"
+    },
+    {
+      "type": "question",
+      "text": "O que te fez perceber que tinha amadurecido?"
+    },
+    {
+      "type": "question",
+      "text": "Qual escolha te aproximou da sua paz interior?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu ao deixar para trás o que era familiar?"
+    },
+    {
+      "type": "question",
+      "text": "Qual virada te ensinou que a vida sempre oferece recomeços?"
+    },
+    {
+      "type": "question",
+      "text": "O que te deu forças para seguir um sonho contra as expectativas?"
+    },
+    {
+      "type": "question",
+      "text": "Qual decisão te ensinou a confiar na sua capacidade de adaptação?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu sobre flexibilidade nos momentos de mudança?"
+    },
+    {
+      "type": "question",
+      "text": "Qual escolha te ensinou a respeitar o seu próprio ritmo de evolução?"
+    },
+    {
+      "type": "question",
+      "text": "O que te fez entender que crescer exige soltar o controle?"
+    },
+    {
+      "type": "question",
+      "text": "Qual momento te ensinou que a coragem nasce na incerteza?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu ao tomar uma decisão que dividiu opiniões?"
+    },
+    {
+      "type": "question",
+      "text": "Qual virada te ensinou a confiar no que ainda não conseguia ver?"
+    },
+    {
+      "type": "question",
+      "text": "O que te deu clareza sobre quem você queria se tornar?"
+    },
+    {
+      "type": "question",
+      "text": "Qual decisão te ensinou a importância de honrar os seus valores?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu sobre recomeçar depois de uma grande perda?"
+    },
+    {
+      "type": "question",
+      "text": "Qual escolha te ensinou a confiar no tempo das coisas?"
+    },
+    {
+      "type": "question",
+      "text": "O que te fez perceber que estava no caminho errado?"
+    },
+    {
+      "type": "question",
+      "text": "Qual momento te ensinou a corrigir o rumo sem culpa?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu ao escolher a sua própria felicidade?"
+    },
+    {
+      "type": "question",
+      "text": "Qual virada te ensinou a abraçar a sua nova fase?"
+    },
+    {
+      "type": "question",
+      "text": "O que te deu forças para assumir as rédeas da sua vida?"
+    },
+    {
+      "type": "question",
+      "text": "Qual decisão te ensinou que o medo passa, mas o arrependimento fica?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu sobre persistir quando tudo parecia incerto?"
+    },
+    {
+      "type": "question",
+      "text": "Qual escolha te ensinou a confiar na sua própria voz?"
+    },
+    {
+      "type": "question",
+      "text": "O que te fez entender que crescer é também recomeçar?"
+    },
+    {
+      "type": "question",
+      "text": "Qual momento te ensinou a aceitar o que está fora do seu controle?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu ao se permitir mudar de ideia?"
+    },
+    {
+      "type": "question",
+      "text": "Qual virada te ensinou a transformar um obstáculo em oportunidade?"
+    },
+    {
+      "type": "question",
+      "text": "O que te deu coragem de buscar uma vida mais alinhada com você?"
+    },
+    {
+      "type": "question",
+      "text": "Qual decisão te ensinou a valorizar cada passo da jornada?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu sobre resiliência ao enfrentar uma escolha dura?"
+    },
+    {
+      "type": "question",
+      "text": "Qual escolha te ensinou a confiar no processo de amadurecer?"
+    },
+    {
+      "type": "question",
+      "text": "O que te fez perceber que tinha forças que não conhecia?"
+    },
+    {
+      "type": "question",
+      "text": "Qual momento te ensinou que recomeços exigem coragem e fé?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu ao confiar numa decisão difícil de explicar?"
+    },
+    {
+      "type": "question",
+      "text": "Qual virada te ensinou a olhar a vida com mais sabedoria?"
+    },
+    {
+      "type": "question",
+      "text": "O que te deu segurança para fazer uma escolha definitiva?"
+    },
+    {
+      "type": "question",
+      "text": "Qual decisão te ensinou a importância de seguir o seu coração?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu sobre crescimento ao sair da zona de conforto?"
+    },
+    {
+      "type": "question",
+      "text": "Qual escolha te ensinou que a vida recompensa a coragem?"
+    },
+    {
+      "type": "question",
+      "text": "O que te fez entender que cada decisão te trouxe até aqui?"
+    },
+    {
+      "type": "question",
+      "text": "Qual momento te ensinou a abraçar a incerteza com confiança?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu ao escolher um caminho desconhecido?"
+    },
+    {
+      "type": "question",
+      "text": "Qual virada te ensinou a confiar nas suas próprias decisões?"
+    },
+    {
+      "type": "question",
+      "text": "O que te deu forças para reconstruir a sua vida do zero?"
+    },
+    {
+      "type": "question",
+      "text": "Qual decisão te ensinou a importância de cuidar de si mesmo?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu sobre maturidade ao tomar uma escolha impopular?"
+    },
+    {
+      "type": "question",
+      "text": "Qual escolha te ensinou a confiar no seu julgamento sob pressão?"
+    },
+    {
+      "type": "question",
+      "text": "O que te fez perceber que tinha crescido mais do que imaginava?"
+    },
+    {
+      "type": "question",
+      "text": "Qual momento te ensinou a valorizar a sua própria coragem?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu ao deixar uma fase confortável para trás?"
+    },
+    {
+      "type": "question",
+      "text": "Qual virada te ensinou a encontrar sentido na mudança?"
+    },
+    {
+      "type": "question",
+      "text": "O que te deu clareza para tomar a decisão mais importante da sua vida?"
+    },
+    {
+      "type": "question",
+      "text": "Qual decisão te ensinou a confiar no recomeço como parte do caminho?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu sobre seguir em frente apesar do medo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual escolha te ensinou que cada fim guarda um novo começo?"
+    },
+    {
+      "type": "question",
+      "text": "O que te fez entender que crescer é uma jornada contínua?"
+    },
+    {
+      "type": "question",
+      "text": "Qual momento te ensinou a aceitar a sua própria evolução?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu ao confiar que tudo tem o seu tempo certo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual virada te ensinou a transformar dor em sabedoria?"
+    },
+    {
+      "type": "question",
+      "text": "O que te deu forças para escolher a si mesmo acima de tudo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual decisão te ensinou a importância de viver com propósito?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu sobre coragem ao recomeçar mais de uma vez?"
+    },
+    {
+      "type": "question",
+      "text": "Qual escolha te ensinou a confiar na sua jornada única?"
+    },
+    {
+      "type": "question",
+      "text": "O que te fez perceber que cada encruzilhada te tornou mais forte?"
+    },
+    {
+      "type": "question",
+      "text": "Qual momento te ensinou a valorizar o caminho, não só o destino?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu ao abraçar uma decisão de coração aberto?"
+    },
+    {
+      "type": "question",
+      "text": "Qual virada te ensinou que o futuro é construído pelas suas escolhas?"
+    },
+    {
+      "type": "question",
+      "text": "O que te deu segurança para confiar na sua própria sabedoria?"
+    },
+    {
+      "type": "question",
+      "text": "Qual decisão te ensinou a importância de honrar quem você é?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu sobre recomeçar com mais consciência?"
+    },
+    {
+      "type": "question",
+      "text": "Qual escolha te ensinou a confiar na sua intuição mais profunda?"
+    },
+    {
+      "type": "question",
+      "text": "O que te fez entender que crescer é abraçar a mudança com fé?"
+    },
+    {
+      "type": "question",
+      "text": "Qual momento te ensinou a confiar no caminho que você escolheu?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu ao seguir o que faz sentido para você?"
+    },
+    {
+      "type": "question",
+      "text": "Qual virada te ensinou a valorizar a coragem de mudar?"
+    },
+    {
+      "type": "question",
+      "text": "O que te deu forças para criar a vida que você queria?"
+    },
+    {
+      "type": "question",
+      "text": "Qual decisão te ensinou que escolher é também abrir mão?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu sobre confiar na sua própria história?"
+    },
+    {
+      "type": "question",
+      "text": "Qual escolha te ensinou que o crescimento vem de dentro?"
+    },
+    {
+      "type": "question",
+      "text": "O que te fez perceber que estava finalmente no lugar certo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual decisão você tomou que só fez sentido tempos depois?"
+    },
+    {
+      "type": "question",
+      "text": "O que te ensinou que o caminho mais difícil às vezes é o mais certo?"
+    }
+  ]
+}

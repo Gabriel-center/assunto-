@@ -1,0 +1,1211 @@
+{
+  "id": "a-dois",
+  "theme": "A Dois",
+  "explores": "perguntas para casais: amor, cumplicidade, memórias e o futuro a dois",
+  "color": "#F7D6DE",
+  "textColor": "#7A2A3C",
+  "accent": "#C95572",
+  "symbol": "💞",
+  "cards": [
+    {
+      "type": "question",
+      "text": "O que te fez perceber que estava se apaixonando por mim?"
+    },
+    {
+      "type": "question",
+      "text": "Qual foi o momento em que você soube que queria ficar comigo?"
+    },
+    {
+      "type": "question",
+      "text": "O que mais te atrai em mim hoje?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lembrança nossa você guarda com mais carinho?"
+    },
+    {
+      "type": "question",
+      "text": "O que você mais admira em mim?"
+    },
+    {
+      "type": "question",
+      "text": "Qual hábito meu te conquista todos os dias?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz se sentir amado por mim?"
+    },
+    {
+      "type": "question",
+      "text": "Qual foi o nosso melhor momento juntos até agora?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria que fizéssemos mais como casal?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sonho você quer realizar comigo?"
+    },
+    {
+      "type": "question",
+      "text": "O que te deixa mais seguro no nosso relacionamento?"
+    },
+    {
+      "type": "question",
+      "text": "Qual foi a primeira coisa que te chamou atenção em mim?"
+    },
+    {
+      "type": "question",
+      "text": "O que você sente quando estamos juntos em silêncio?"
+    },
+    {
+      "type": "question",
+      "text": "Qual gesto meu te faz sentir cuidado?"
+    },
+    {
+      "type": "question",
+      "text": "O que você mais valoriza na nossa relação?"
+    },
+    {
+      "type": "question",
+      "text": "Qual viagem você sonha em fazer comigo?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz rir mais quando estamos juntos?"
+    },
+    {
+      "type": "question",
+      "text": "Qual foi a nossa conversa mais marcante?"
+    },
+    {
+      "type": "question",
+      "text": "O que você descobriu sobre o amor estando comigo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual qualidade minha você gostaria que nossos filhos herdassem?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir que somos um bom time?"
+    },
+    {
+      "type": "question",
+      "text": "Qual foi o desafio que nos deixou mais fortes?"
+    },
+    {
+      "type": "question",
+      "text": "O que você mais sente falta quando estamos longe?"
+    },
+    {
+      "type": "question",
+      "text": "Qual detalhe do nosso começo você nunca esqueceu?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz acreditar no nosso futuro?"
+    },
+    {
+      "type": "question",
+      "text": "Qual foi o momento mais romântico que vivemos?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de me dizer mais vezes?"
+    },
+    {
+      "type": "question",
+      "text": "Qual parte da nossa rotina você mais ama?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir que sou o seu lar?"
+    },
+    {
+      "type": "question",
+      "text": "Qual surpresa minha te marcou?"
+    },
+    {
+      "type": "question",
+      "text": "O que você quer construir comigo nos próximos anos?"
+    },
+    {
+      "type": "question",
+      "text": "Qual foi a vez que você mais se orgulhou de mim?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz se sentir compreendido por mim?"
+    },
+    {
+      "type": "question",
+      "text": "Qual música te lembra de nós dois?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de melhorar na nossa relação juntos?"
+    },
+    {
+      "type": "question",
+      "text": "Qual foi o gesto meu que mais te tocou?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz escolher ficar comigo todos os dias?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sonho nosso você quer ver realizado primeiro?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu sobre você mesmo estando comigo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual foi o momento em que você se sentiu mais conectado a mim?"
+    },
+    {
+      "type": "question",
+      "text": "Complete: 'O que mais amo em você é...'"
+    },
+    {
+      "type": "question",
+      "text": "Complete: 'Me apaixonei por você quando...'"
+    },
+    {
+      "type": "question",
+      "text": "Complete: 'Meu momento favorito com você foi...'"
+    },
+    {
+      "type": "question",
+      "text": "Complete: 'Sonho em viver com você...'"
+    },
+    {
+      "type": "question",
+      "text": "Complete: 'Você me faz sentir...'"
+    },
+    {
+      "type": "question",
+      "text": "Complete: 'O que mais admiro em nós é...'"
+    },
+    {
+      "type": "question",
+      "text": "Complete: 'Quando penso no nosso futuro, eu...'"
+    },
+    {
+      "type": "question",
+      "text": "Complete: 'Você me ensinou que o amor é...'"
+    },
+    {
+      "type": "question",
+      "text": "Complete: 'O detalhe seu que me conquista é...'"
+    },
+    {
+      "type": "question",
+      "text": "Complete: 'Eu me sinto em casa quando...'"
+    },
+    {
+      "type": "question",
+      "text": "O que aprendemos juntos com as nossas dificuldades?"
+    },
+    {
+      "type": "question",
+      "text": "Qual foi a maior lição que o nosso relacionamento te deu?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria que conversássemos mais abertamente?"
+    },
+    {
+      "type": "question",
+      "text": "Qual medo você gostaria de superar comigo?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir apoiado nos momentos difíceis?"
+    },
+    {
+      "type": "question",
+      "text": "Qual hábito nosso você gostaria de criar juntos?"
+    },
+    {
+      "type": "question",
+      "text": "O que você precisa de mim quando está mal?"
+    },
+    {
+      "type": "question",
+      "text": "Qual conversa difícil nos aproximou?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir que crescemos como casal?"
+    },
+    {
+      "type": "question",
+      "text": "Qual diferença entre nós você aprendeu a amar?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de pedir desculpas a mim?"
+    },
+    {
+      "type": "question",
+      "text": "Qual mudança em nós te deixou mais feliz?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir que vale a pena trabalhar pela nossa relação?"
+    },
+    {
+      "type": "question",
+      "text": "Qual foi a reconciliação que nos fortaleceu?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria que eu entendesse melhor sobre você?"
+    },
+    {
+      "type": "question",
+      "text": "Qual aprendizado nosso você levaria para a vida?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz confiar plenamente em mim?"
+    },
+    {
+      "type": "question",
+      "text": "Qual desafio você quer enfrentar ao meu lado?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir que somos parceiros de verdade?"
+    },
+    {
+      "type": "question",
+      "text": "Qual parte de você floresceu desde que estamos juntos?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir mais próximo de mim emocionalmente?"
+    },
+    {
+      "type": "question",
+      "text": "Qual foi a vez que você se sentiu mais amado por mim?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria que fizéssemos para nos conectar mais?"
+    },
+    {
+      "type": "question",
+      "text": "Qual demonstração de carinho você mais valoriza?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir desejado e especial?"
+    },
+    {
+      "type": "question",
+      "text": "Qual momento de ternura nosso você guarda?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir seguro para ser você mesmo comigo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual foi o abraço nosso que você nunca esqueceu?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir que pode confiar seus segredos a mim?"
+    },
+    {
+      "type": "question",
+      "text": "Qual gesto pequeno meu significa muito para você?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir profundamente conectado a mim?"
+    },
+    {
+      "type": "question",
+      "text": "Qual foi a vez que você se sentiu mais compreendido por mim?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de viver de novo comigo pela primeira vez?"
+    },
+    {
+      "type": "question",
+      "text": "Qual parte do nosso amor te surpreende até hoje?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir que escolheu a pessoa certa?"
+    },
+    {
+      "type": "question",
+      "text": "Onde você se imagina morando comigo no futuro?"
+    },
+    {
+      "type": "question",
+      "text": "Qual tradição você gostaria de criar para nós dois?"
+    },
+    {
+      "type": "question",
+      "text": "O que você sonha em conquistar ao meu lado?"
+    },
+    {
+      "type": "question",
+      "text": "Qual aventura você quer viver comigo?"
+    },
+    {
+      "type": "question",
+      "text": "O que você espera para o nosso futuro?"
+    },
+    {
+      "type": "question",
+      "text": "Qual versão de nós você imagina daqui a dez anos?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de construir juntos?"
+    },
+    {
+      "type": "question",
+      "text": "Qual fase da nossa vida você mais espera viver?"
+    },
+    {
+      "type": "question",
+      "text": "O que você quer que nunca mude entre nós?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sonho em comum te empolga mais?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de aprender comigo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lugar você quer conhecer ao meu lado?"
+    },
+    {
+      "type": "question",
+      "text": "O que você imagina para a nossa velhice juntos?"
+    },
+    {
+      "type": "question",
+      "text": "Qual projeto de vida você quer realizar comigo?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir que temos um futuro bonito pela frente?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de agradecer a mim?"
+    },
+    {
+      "type": "question",
+      "text": "Qual coisa que eu faço te faz sentir amado?"
+    },
+    {
+      "type": "question",
+      "text": "O que você admira na forma como eu te trato?"
+    },
+    {
+      "type": "question",
+      "text": "Qual qualidade minha você descobriu com o tempo?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir sortudo por estar comigo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual mudança boa eu trouxe para a sua vida?"
+    },
+    {
+      "type": "question",
+      "text": "O que você valoriza na forma como cuidamos um do outro?"
+    },
+    {
+      "type": "question",
+      "text": "Qual gesto meu você gostaria de retribuir?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir orgulho de nós como casal?"
+    },
+    {
+      "type": "question",
+      "text": "Qual parte da minha personalidade você mais celebra?"
+    },
+    {
+      "type": "question",
+      "text": "Qual foi o nosso encontro mais engraçado?"
+    },
+    {
+      "type": "question",
+      "text": "Qual mania minha você acha fofa mesmo se irritando?"
+    },
+    {
+      "type": "question",
+      "text": "Qual seria o nosso dia perfeito juntos?"
+    },
+    {
+      "type": "question",
+      "text": "Qual apelido carinhoso você mais gosta de me chamar?"
+    },
+    {
+      "type": "question",
+      "text": "Qual foi a maior bobagem que já rimos juntos?"
+    },
+    {
+      "type": "question",
+      "text": "Qual série ou filme você só quer assistir comigo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual comida representa a nossa relação?"
+    },
+    {
+      "type": "question",
+      "text": "Qual foi a foto nossa que você mais gosta?"
+    },
+    {
+      "type": "question",
+      "text": "Qual música tocaria numa noite especial nossa?"
+    },
+    {
+      "type": "question",
+      "text": "Qual viagem maluca você toparia fazer comigo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual hábito nosso de casal você acha o mais gostoso?"
+    },
+    {
+      "type": "question",
+      "text": "Qual brincadeira interna nossa sempre te faz rir?"
+    },
+    {
+      "type": "question",
+      "text": "Qual seria a nossa comemoração de aniversário dos sonhos?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lugar simples vira especial quando estamos juntos?"
+    },
+    {
+      "type": "question",
+      "text": "Qual surpresa você adoraria receber de mim?"
+    },
+    {
+      "type": "question",
+      "text": "O que o amor significa para você hoje?"
+    },
+    {
+      "type": "question",
+      "text": "Qual a sua definição de um relacionamento feliz?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu sobre amar de verdade?"
+    },
+    {
+      "type": "question",
+      "text": "Qual conselho de amor você daria a um casal começando?"
+    },
+    {
+      "type": "question",
+      "text": "O que você acha que mantém um amor vivo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual é o ingrediente mais importante numa relação para você?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz acreditar no nosso amor?"
+    },
+    {
+      "type": "question",
+      "text": "Qual foi a maior prova de amor que você já recebeu de mim?"
+    },
+    {
+      "type": "question",
+      "text": "O que você acha que torna a nossa relação única?"
+    },
+    {
+      "type": "question",
+      "text": "Qual amor você quer que o nosso seja daqui a muitos anos?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir que somos uma equipe?"
+    },
+    {
+      "type": "question",
+      "text": "Qual qualidade nossa como casal te deixa orgulhoso?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de celebrar sobre nós hoje?"
+    },
+    {
+      "type": "question",
+      "text": "Qual foi o momento em que você se sentiu mais feliz comigo?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir que pode contar comigo para tudo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sonho você adiou e quer realizar comigo agora?"
+    },
+    {
+      "type": "question",
+      "text": "O que você mais valoriza nas nossas conversas?"
+    },
+    {
+      "type": "question",
+      "text": "Qual gesto de carinho nosso você nunca quer perder?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir que crescemos juntos?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lembrança nossa te faz sorrir num dia ruim?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de fazer para me surpreender?"
+    },
+    {
+      "type": "question",
+      "text": "Qual parte de mim você gostaria de conhecer ainda mais?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir amado nos pequenos momentos?"
+    },
+    {
+      "type": "question",
+      "text": "Qual desafio superamos que te deixou orgulhoso de nós?"
+    },
+    {
+      "type": "question",
+      "text": "O que você espera que façamos juntos este ano?"
+    },
+    {
+      "type": "question",
+      "text": "Qual foi a vez que você sentiu mais confiança no nosso amor?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir que vale a pena cada dia ao meu lado?"
+    },
+    {
+      "type": "question",
+      "text": "Qual momento nosso você reviveria agora mesmo?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de me dizer que talvez nunca tenha dito?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sonho de casal te dá mais esperança?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir que somos feitos um para o outro?"
+    },
+    {
+      "type": "question",
+      "text": "Qual hábito nosso te traz mais conforto?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu sobre paciência estando comigo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual foi a vez que me senti mais cuidado por você?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de melhorar em nós, com carinho?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lembrança do nosso início você ama relembrar?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir que somos um porto seguro um para o outro?"
+    },
+    {
+      "type": "question",
+      "text": "Qual viagem nossa foi a mais inesquecível?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de planejar comigo para o futuro?"
+    },
+    {
+      "type": "question",
+      "text": "Qual gesto meu te fez sentir profundamente amado?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz acreditar que podemos superar qualquer coisa juntos?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sonho você quer realizar de mãos dadas comigo?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir que escolhemos um ao outro todos os dias?"
+    },
+    {
+      "type": "question",
+      "text": "Qual parte da nossa história você mais valoriza?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de viver comigo antes de envelhecermos?"
+    },
+    {
+      "type": "question",
+      "text": "Qual foi o momento em que você sentiu que o nosso amor era especial?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir que crescemos como pessoas estando juntos?"
+    },
+    {
+      "type": "question",
+      "text": "Qual demonstração de amor você gostaria de receber mais?"
+    },
+    {
+      "type": "question",
+      "text": "O que você admira na nossa forma de resolver conflitos?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lembrança nossa você gostaria de eternizar?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir que somos cúmplices de verdade?"
+    },
+    {
+      "type": "question",
+      "text": "Qual conquista nossa te deixou mais orgulhoso?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de agradecer ao nosso relacionamento?"
+    },
+    {
+      "type": "question",
+      "text": "Qual versão sua você gosta de ser quando está comigo?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir que somos parceiros para a vida?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sonho nosso você quer começar a planejar hoje?"
+    },
+    {
+      "type": "question",
+      "text": "O que você sente quando me vê feliz?"
+    },
+    {
+      "type": "question",
+      "text": "Qual foi o momento em que nosso amor te surpreendeu?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir que vale a pena construir uma vida comigo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual gesto nosso de carinho representa bem o nosso amor?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de descobrir juntos no futuro?"
+    },
+    {
+      "type": "question",
+      "text": "Qual qualidade nossa você quer fortalecer como casal?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir que somos um lar um para o outro?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lembrança nossa traz a sensação de que tudo valeu a pena?"
+    },
+    {
+      "type": "question",
+      "text": "O que você quer prometer a nós dois para o futuro?"
+    },
+    {
+      "type": "question",
+      "text": "Qual foi a vez que você se sentiu mais grato por me ter?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz acreditar que o nosso amor pode durar a vida toda?"
+    },
+    {
+      "type": "question",
+      "text": "Qual foi o primeiro pensamento que você teve sobre mim?"
+    },
+    {
+      "type": "question",
+      "text": "O que mudou em você desde que começamos a namorar?"
+    },
+    {
+      "type": "question",
+      "text": "Qual qualidade minha você não esperava amar tanto?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir que somos melhores juntos?"
+    },
+    {
+      "type": "question",
+      "text": "Qual foi a vez que você sentiu mais saudade de mim?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de fazer comigo num fim de semana livre?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lembrança nossa te dá borboletas no estômago?"
+    },
+    {
+      "type": "question",
+      "text": "O que te conquistou de vez na nossa relação?"
+    },
+    {
+      "type": "question",
+      "text": "Qual gesto meu te faz sentir prioridade na minha vida?"
+    },
+    {
+      "type": "question",
+      "text": "O que você descobriu sobre parceria estando comigo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual foi o momento mais terno que vivemos?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir que pode envelhecer ao meu lado?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sonho nosso você guarda no coração?"
+    },
+    {
+      "type": "question",
+      "text": "O que você mais gosta de fazer comigo num dia comum?"
+    },
+    {
+      "type": "question",
+      "text": "Qual foi a vez que nos sentimos mais cúmplices?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sorrir quando pensa em mim durante o dia?"
+    },
+    {
+      "type": "question",
+      "text": "Qual hábito nosso de casal você não troca por nada?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de aprender a fazer comigo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual foi a nossa maior aventura juntos?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir amado mesmo nos dias corridos?"
+    },
+    {
+      "type": "question",
+      "text": "Qual parte da nossa rotina te traz mais aconchego?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de comemorar sobre nós este ano?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lembrança nossa você revive quando sente saudade?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz acreditar que fizemos a escolha certa?"
+    },
+    {
+      "type": "question",
+      "text": "Qual qualidade nossa como casal você mais valoriza?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de me agradecer hoje?"
+    },
+    {
+      "type": "question",
+      "text": "Qual foi o momento em que você sentiu mais orgulho de nós?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir que somos um time imbatível?"
+    },
+    {
+      "type": "question",
+      "text": "Qual surpresa você gostaria de me preparar?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu sobre amar nos detalhes estando comigo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual viagem nossa você quer repetir?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir que sou o seu melhor amigo também?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sonho de futuro nosso te empolga mais?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de melhorar em nós com carinho?"
+    },
+    {
+      "type": "question",
+      "text": "Qual foi a vez que me senti mais apoiado por você?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir que nosso amor amadurece a cada dia?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lembrança do nosso primeiro encontro você guarda?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de viver comigo antes de qualquer outra coisa?"
+    },
+    {
+      "type": "question",
+      "text": "Qual parte de mim você aprendeu a amar com o tempo?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir que estamos construindo algo sólido?"
+    },
+    {
+      "type": "question",
+      "text": "Qual gesto carinhoso meu te marcou recentemente?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de planejar para a nossa próxima data especial?"
+    },
+    {
+      "type": "question",
+      "text": "Qual foi o momento em que você sentiu que nosso amor era único?"
+    },
+    {
+      "type": "question",
+      "text": "Qual qualidade sua floresceu desde que estamos juntos?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de prometer a nós dois?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lembrança nossa você gostaria de eternizar numa foto?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir que somos parceiros para qualquer desafio?"
+    },
+    {
+      "type": "question",
+      "text": "O que você mais admira na forma como nos cuidamos?"
+    },
+    {
+      "type": "question",
+      "text": "Qual foi a nossa conversa que mais te tocou o coração?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir que escolheria você de novo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual hábito nosso te dá mais segurança?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de viver de novo comigo como se fosse a primeira vez?"
+    },
+    {
+      "type": "question",
+      "text": "Qual parte da nossa história você mais ama contar?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir que somos um refúgio um para o outro?"
+    },
+    {
+      "type": "question",
+      "text": "Qual demonstração de amor minha você mais valoriza?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de descobrir comigo no futuro?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz acreditar no nosso para sempre?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lembrança nossa te traz mais paz?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de fazer comigo numa noite especial?"
+    },
+    {
+      "type": "question",
+      "text": "Qual qualidade nossa você quer fortalecer juntos?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir que crescemos como casal e como pessoas?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sonho em comum você quer começar a realizar?"
+    },
+    {
+      "type": "question",
+      "text": "O que você mais gosta de ver em mim quando estou feliz?"
+    },
+    {
+      "type": "question",
+      "text": "Qual foi o momento mais inesquecível da nossa relação?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir que pode confiar tudo a mim?"
+    },
+    {
+      "type": "question",
+      "text": "Qual aventura você quer viver ao meu lado ainda este ano?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de me dizer que enche o seu coração?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lembrança nossa você reviveria neste exato momento?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir que somos cúmplices em tudo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual gesto meu te faz sentir verdadeiramente especial?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de construir comigo nos próximos anos?"
+    },
+    {
+      "type": "question",
+      "text": "Qual parte do nosso amor te surpreende todos os dias?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir que vale a pena estar comigo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sonho nosso você quer transformar em realidade primeiro?"
+    },
+    {
+      "type": "question",
+      "text": "O que você admira na forma como enfrentamos as dificuldades?"
+    },
+    {
+      "type": "question",
+      "text": "Qual foi a vez que você sentiu mais gratidão por me ter?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lembrança nossa te faz acreditar no nosso futuro?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de viver comigo enquanto somos jovens?"
+    },
+    {
+      "type": "question",
+      "text": "Qual qualidade minha te faz sentir orgulho de me ter ao lado?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir que nosso amor é maduro e verdadeiro?"
+    },
+    {
+      "type": "question",
+      "text": "Qual surpresa você adoraria que eu preparasse para você?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu sobre você mesmo amando a mim?"
+    },
+    {
+      "type": "question",
+      "text": "Qual momento nosso você descreveria como perfeito?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir que somos parceiros de vida?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sonho de casal você imagina realizando comigo?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de melhorar na nossa comunicação?"
+    },
+    {
+      "type": "question",
+      "text": "Qual foi a vez que nosso amor te emocionou?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lembrança nossa você guarda como um tesouro?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de celebrar sobre o nosso amor hoje?"
+    },
+    {
+      "type": "question",
+      "text": "Qual parte de mim você quer conhecer ainda mais profundamente?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir amado nas pequenas atitudes do dia a dia?"
+    },
+    {
+      "type": "question",
+      "text": "Qual desafio superamos que te deixou mais orgulhoso de nós?"
+    },
+    {
+      "type": "question",
+      "text": "O que você espera que vivamos juntos nesta fase?"
+    },
+    {
+      "type": "question",
+      "text": "Qual foi o momento em que você confiou de vez no nosso amor?"
+    },
+    {
+      "type": "question",
+      "text": "Qual momento nosso você reviveria agora mesmo se pudesse?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de me confessar com carinho?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sonho de casal te dá mais esperança no futuro?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir que fomos feitos para nos encontrar?"
+    },
+    {
+      "type": "question",
+      "text": "Qual hábito nosso te traz mais conforto e segurança?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu sobre paciência e amor estando comigo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual foi a vez que você se sentiu mais cuidado por mim?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de planejar comigo para o nosso futuro?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz acreditar que superamos qualquer coisa juntos?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir que escolhemos construir uma vida juntos?"
+    },
+    {
+      "type": "question",
+      "text": "Qual parte da nossa jornada você mais valoriza?"
+    },
+    {
+      "type": "question",
+      "text": "Qual foi o instante em que sentiu que o nosso amor era especial?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir que crescemos lado a lado?"
+    },
+    {
+      "type": "question",
+      "text": "Qual demonstração de amor você gostaria de receber mais de mim?"
+    }
+  ]
+}

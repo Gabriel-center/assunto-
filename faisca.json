@@ -1,0 +1,1211 @@
+{
+  "id": "faisca",
+  "theme": "Faísca",
+  "explores": "o que te move: ambições, curiosidade, paixões e sonhos",
+  "color": "#FBF0CE",
+  "textColor": "#6B5410",
+  "accent": "#C49A2E",
+  "symbol": "⚡",
+  "cards": [
+    {
+      "type": "question",
+      "text": "O que te faz perder a noção do tempo de tão envolvido?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sonho você guarda mas raramente conta para alguém?"
+    },
+    {
+      "type": "question",
+      "text": "O que te dá energia logo de manhã?"
+    },
+    {
+      "type": "question",
+      "text": "Qual paixão sua surpreende quem te conhece pouco?"
+    },
+    {
+      "type": "question",
+      "text": "O que você faria se tivesse coragem total?"
+    },
+    {
+      "type": "question",
+      "text": "Qual habilidade você morre de vontade de dominar?"
+    },
+    {
+      "type": "question",
+      "text": "O que te deixa genuinamente animado ultimamente?"
+    },
+    {
+      "type": "question",
+      "text": "Qual projeto você sonha em tirar do papel?"
+    },
+    {
+      "type": "question",
+      "text": "O que te motiva a continuar mesmo quando é difícil?"
+    },
+    {
+      "type": "question",
+      "text": "Qual curiosidade vive te puxando para aprender coisas novas?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir vivo de verdade?"
+    },
+    {
+      "type": "question",
+      "text": "Qual ambição você nutre em silêncio?"
+    },
+    {
+      "type": "question",
+      "text": "O que você criaria se tivesse tempo e recursos ilimitados?"
+    },
+    {
+      "type": "question",
+      "text": "Qual paixão você deixou de lado e gostaria de retomar?"
+    },
+    {
+      "type": "question",
+      "text": "O que te dá vontade de pular da cama num dia bom?"
+    },
+    {
+      "type": "question",
+      "text": "Qual meta sua parece ousada até para você mesmo?"
+    },
+    {
+      "type": "question",
+      "text": "O que te inspira a ser melhor a cada dia?"
+    },
+    {
+      "type": "question",
+      "text": "Qual assunto você poderia estudar por horas sem cansar?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir orgulho do seu próprio esforço?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sonho de infância ainda mora em você?"
+    },
+    {
+      "type": "question",
+      "text": "O que você quer construir com a sua vida?"
+    },
+    {
+      "type": "question",
+      "text": "Qual desafio te empolga em vez de te assustar?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz vibrar quando você fala sobre isso?"
+    },
+    {
+      "type": "question",
+      "text": "Qual paixão te conecta com a sua essência?"
+    },
+    {
+      "type": "question",
+      "text": "O que você faria todo dia se pudesse viver da sua paixão?"
+    },
+    {
+      "type": "question",
+      "text": "Qual conquista você ainda quer muito alcançar?"
+    },
+    {
+      "type": "question",
+      "text": "O que te dá uma sensação de propósito?"
+    },
+    {
+      "type": "question",
+      "text": "Qual ideia te empolga tanto que você esquece de dormir?"
+    },
+    {
+      "type": "question",
+      "text": "O que você quer aprender antes de envelhecer?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sonho parece distante mas você se recusa a abandonar?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir que está no caminho certo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual talento seu você gostaria de explorar mais?"
+    },
+    {
+      "type": "question",
+      "text": "O que te dá vontade de recomeçar do zero, no bom sentido?"
+    },
+    {
+      "type": "question",
+      "text": "Qual aventura está na sua lista há tempo demais?"
+    },
+    {
+      "type": "question",
+      "text": "O que te move quando ninguém está olhando?"
+    },
+    {
+      "type": "question",
+      "text": "Qual paixão te faz esquecer o mundo ao redor?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de criar e deixar como legado?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sonho você realizaria amanhã se o medo não existisse?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir orgulho da sua trajetória?"
+    },
+    {
+      "type": "question",
+      "text": "Qual habilidade você admira tanto que gostaria de ter?"
+    },
+    {
+      "type": "question",
+      "text": "O que te dá força para perseguir os seus objetivos?"
+    },
+    {
+      "type": "question",
+      "text": "Qual curiosidade infantil você ainda carrega?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faria dizer 'valeu a pena' no fim da vida?"
+    },
+    {
+      "type": "question",
+      "text": "Qual projeto te daria mais orgulho de concluir?"
+    },
+    {
+      "type": "question",
+      "text": "O que te empolga no seu futuro?"
+    },
+    {
+      "type": "question",
+      "text": "Qual paixão você gostaria de compartilhar com mais gente?"
+    },
+    {
+      "type": "question",
+      "text": "O que você quer experimentar pela primeira vez este ano?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sonho você sente que nasceu para realizar?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir imparável?"
+    },
+    {
+      "type": "question",
+      "text": "Qual meta te tira da zona de conforto de um jeito bom?"
+    },
+    {
+      "type": "question",
+      "text": "Complete: 'Eu me sinto vivo quando...'"
+    },
+    {
+      "type": "question",
+      "text": "Complete: 'O sonho que eu nunca abandonei é...'"
+    },
+    {
+      "type": "question",
+      "text": "Complete: 'Se eu tivesse coragem total, eu...'"
+    },
+    {
+      "type": "question",
+      "text": "Complete: 'O que mais me move na vida é...'"
+    },
+    {
+      "type": "question",
+      "text": "Complete: 'Eu poderia passar horas estudando...'"
+    },
+    {
+      "type": "question",
+      "text": "Complete: 'A paixão que me define é...'"
+    },
+    {
+      "type": "question",
+      "text": "Complete: 'Eu quero muito aprender a...'"
+    },
+    {
+      "type": "question",
+      "text": "Complete: 'O que me faz pular da cama é...'"
+    },
+    {
+      "type": "question",
+      "text": "Complete: 'Meu maior sonho ainda é...'"
+    },
+    {
+      "type": "question",
+      "text": "Complete: 'Eu me sinto realizado quando...'"
+    },
+    {
+      "type": "question",
+      "text": "Qual realização te daria a sensação de ter vencido na vida?"
+    },
+    {
+      "type": "question",
+      "text": "O que você faria com um ano sabático totalmente livre?"
+    },
+    {
+      "type": "question",
+      "text": "Qual paixão te trouxe as melhores amizades?"
+    },
+    {
+      "type": "question",
+      "text": "O que te dá vontade de melhorar todos os dias?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sonho você adiou e ainda quer realizar?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir que está crescendo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual desafio você toparia agora se soubesse que daria certo?"
+    },
+    {
+      "type": "question",
+      "text": "O que te enche de entusiasmo quando você acorda?"
+    },
+    {
+      "type": "question",
+      "text": "Qual paixão te ajuda a esquecer os problemas?"
+    },
+    {
+      "type": "question",
+      "text": "O que você criaria para o mundo se pudesse?"
+    },
+    {
+      "type": "question",
+      "text": "Qual ambição te assusta de tão grande?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz acreditar que tudo é possível?"
+    },
+    {
+      "type": "question",
+      "text": "Qual habilidade você está desenvolvendo agora?"
+    },
+    {
+      "type": "question",
+      "text": "O que te dá motivação nos dias sem inspiração?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sonho você gostaria de realizar com alguém que ama?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir orgulho da pessoa que você está se tornando?"
+    },
+    {
+      "type": "question",
+      "text": "Qual projeto te faz brilhar os olhos só de pensar?"
+    },
+    {
+      "type": "question",
+      "text": "O que você quer dominar antes dos próximos cinco anos?"
+    },
+    {
+      "type": "question",
+      "text": "Qual paixão você descobriu tarde e adorou?"
+    },
+    {
+      "type": "question",
+      "text": "O que te dá coragem para tentar de novo depois de uma falha?"
+    },
+    {
+      "type": "question",
+      "text": "Qual meta te faz sentir que a vida tem direção?"
+    },
+    {
+      "type": "question",
+      "text": "O que te empolga a ponto de querer contar para todo mundo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sonho você protege como um segredo precioso?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir que está vivendo com propósito?"
+    },
+    {
+      "type": "question",
+      "text": "Qual aventura você embarcaria sem pensar?"
+    },
+    {
+      "type": "question",
+      "text": "O que te dá vontade de aprender algo completamente novo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual paixão te conecta com pessoas parecidas com você?"
+    },
+    {
+      "type": "question",
+      "text": "O que você faria se pudesse recomeçar uma carreira do zero?"
+    },
+    {
+      "type": "question",
+      "text": "Qual conquista te deixaria orgulhoso pelo resto da vida?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir que tem muito a oferecer ao mundo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sonho você realizaria primeiro se pudesse escolher um?"
+    },
+    {
+      "type": "question",
+      "text": "O que te move quando o cansaço bate?"
+    },
+    {
+      "type": "question",
+      "text": "Qual habilidade você gostaria de ensinar para alguém?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir entusiasmo genuíno?"
+    },
+    {
+      "type": "question",
+      "text": "Qual projeto criativo você adoraria começar?"
+    },
+    {
+      "type": "question",
+      "text": "O que te inspira a sair da rotina?"
+    },
+    {
+      "type": "question",
+      "text": "Qual paixão te faz sentir mais você mesmo?"
+    },
+    {
+      "type": "question",
+      "text": "O que você quer descobrir sobre o mundo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sonho te faz acordar mais cedo de empolgação?"
+    },
+    {
+      "type": "question",
+      "text": "O que te dá vontade de se superar?"
+    },
+    {
+      "type": "question",
+      "text": "Qual meta você definiria se soubesse que não pode fracassar?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz vibrar de curiosidade?"
+    },
+    {
+      "type": "question",
+      "text": "Qual realização daria sentido aos seus esforços?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de explorar que nunca teve coragem?"
+    },
+    {
+      "type": "question",
+      "text": "Qual paixão te faz feliz de um jeito simples?"
+    },
+    {
+      "type": "question",
+      "text": "O que te motiva a sair da zona de conforto?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sonho você gostaria de transformar em realidade este ano?"
+    },
+    {
+      "type": "question",
+      "text": "O que te enche de orgulho quando você olha para trás?"
+    },
+    {
+      "type": "question",
+      "text": "Qual aventura mudaria a sua vida se você topasse?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz acreditar no seu potencial?"
+    },
+    {
+      "type": "question",
+      "text": "Qual habilidade te abriria portas que você sonha em atravessar?"
+    },
+    {
+      "type": "question",
+      "text": "O que te dá vontade de criar algo do nada?"
+    },
+    {
+      "type": "question",
+      "text": "Qual paixão te define quando alguém pergunta quem você é?"
+    },
+    {
+      "type": "question",
+      "text": "O que te move a ajudar outras pessoas?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sonho coletivo você gostaria de ajudar a realizar?"
+    },
+    {
+      "type": "question",
+      "text": "O que te empolga sobre as possibilidades do futuro?"
+    },
+    {
+      "type": "question",
+      "text": "Qual meta pessoal te deixaria mais realizado?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir uma faísca de inspiração?"
+    },
+    {
+      "type": "question",
+      "text": "Qual curiosidade você gostaria de finalmente satisfazer?"
+    },
+    {
+      "type": "question",
+      "text": "O que te daria coragem de mudar de rumo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sonho você sente que vale qualquer sacrifício?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir vivo quando você pratica?"
+    },
+    {
+      "type": "question",
+      "text": "Qual habilidade você admira e gostaria de cultivar?"
+    },
+    {
+      "type": "question",
+      "text": "O que te dá vontade de acordar e fazer acontecer?"
+    },
+    {
+      "type": "question",
+      "text": "Qual paixão você gostaria de transformar em algo maior?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir que está no lugar certo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual conquista te daria a maior sensação de liberdade?"
+    },
+    {
+      "type": "question",
+      "text": "O que te inspira a continuar sonhando?"
+    },
+    {
+      "type": "question",
+      "text": "Qual projeto te faria sentir que deixou a sua marca?"
+    },
+    {
+      "type": "question",
+      "text": "O que te dá energia para enfrentar grandes desafios?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sonho você realizaria se tivesse certeza do sucesso?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz brilhar quando você está fazendo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual paixão te trouxe os momentos mais felizes?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de aprender só pelo prazer de aprender?"
+    },
+    {
+      "type": "question",
+      "text": "Qual meta te faria sentir que cresceu de verdade?"
+    },
+    {
+      "type": "question",
+      "text": "O que te dá vontade de explorar o desconhecido?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sonho você guarda para um dia em que tiver coragem?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir parte de algo importante?"
+    },
+    {
+      "type": "question",
+      "text": "Qual habilidade você gostaria de ter na ponta dos dedos?"
+    },
+    {
+      "type": "question",
+      "text": "O que te move a ser melhor do que ontem?"
+    },
+    {
+      "type": "question",
+      "text": "Qual paixão você levaria para qualquer fase da sua vida?"
+    },
+    {
+      "type": "question",
+      "text": "O que te empolga quando você imagina o seu futuro ideal?"
+    },
+    {
+      "type": "question",
+      "text": "Qual realização te faria sentir profundamente grato?"
+    },
+    {
+      "type": "question",
+      "text": "O que te dá vontade de começar algo novo hoje mesmo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sonho você sente que está finalmente ao seu alcance?"
+    },
+    {
+      "type": "question",
+      "text": "O que te inspira nas pessoas que perseguem seus sonhos?"
+    },
+    {
+      "type": "question",
+      "text": "Qual projeto te faria sentir que viveu com intensidade?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz acreditar que vale a pena tentar?"
+    },
+    {
+      "type": "question",
+      "text": "Qual habilidade você desenvolveria se tivesse mais tempo?"
+    },
+    {
+      "type": "question",
+      "text": "O que te move quando você pensa nas pessoas que ama?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sonho você realizaria para honrar quem te apoiou?"
+    },
+    {
+      "type": "question",
+      "text": "O que te dá entusiasmo de viver plenamente?"
+    },
+    {
+      "type": "question",
+      "text": "Qual paixão te faz sentir que o tempo voa?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faria sentir realizado ao olhar para a sua vida?"
+    },
+    {
+      "type": "question",
+      "text": "Qual meta te empolga tanto que você já começou a planejar?"
+    },
+    {
+      "type": "question",
+      "text": "O que te dá vontade de descobrir do que você é capaz?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sonho você gostaria de dividir com o mundo?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir que tem um chamado?"
+    },
+    {
+      "type": "question",
+      "text": "Qual aventura te daria as melhores histórias para contar?"
+    },
+    {
+      "type": "question",
+      "text": "O que te inspira a transformar ideias em ações?"
+    },
+    {
+      "type": "question",
+      "text": "Qual habilidade você admira e quer conquistar com esforço?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir orgulho de perseguir seus objetivos?"
+    },
+    {
+      "type": "question",
+      "text": "Qual paixão te conecta com a sua versão mais feliz?"
+    },
+    {
+      "type": "question",
+      "text": "O que te dá motivação para recomeçar quantas vezes for preciso?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sonho você sente que define o seu propósito?"
+    },
+    {
+      "type": "question",
+      "text": "O que te empolga sobre o que ainda está por vir?"
+    },
+    {
+      "type": "question",
+      "text": "Qual realização te faria sentir que valeu a pena lutar?"
+    },
+    {
+      "type": "question",
+      "text": "O que te move a deixar o mundo um pouco melhor?"
+    },
+    {
+      "type": "question",
+      "text": "Qual habilidade você gostaria de transmitir para o futuro?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir que está construindo algo que importa?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sonho te faz sorrir só de imaginar realizado?"
+    },
+    {
+      "type": "question",
+      "text": "O que te dá coragem para perseguir o que parece impossível?"
+    },
+    {
+      "type": "question",
+      "text": "Qual paixão você gostaria de aprofundar a partir de hoje?"
+    },
+    {
+      "type": "question",
+      "text": "O que te inspira a não desistir dos seus sonhos?"
+    },
+    {
+      "type": "question",
+      "text": "Qual meta te faria sentir imensamente orgulhoso?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz acordar com vontade de viver intensamente?"
+    },
+    {
+      "type": "question",
+      "text": "Qual aventura você embarcaria para se redescobrir?"
+    },
+    {
+      "type": "question",
+      "text": "O que te dá a sensação de estar realizando o seu potencial?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sonho você sente que nasceu para perseguir?"
+    },
+    {
+      "type": "question",
+      "text": "O que te move quando você pensa no tipo de pessoa que quer ser?"
+    },
+    {
+      "type": "question",
+      "text": "Qual paixão te faz sentir gratidão por estar vivo?"
+    },
+    {
+      "type": "question",
+      "text": "O que te empolga sobre as suas próprias possibilidades?"
+    },
+    {
+      "type": "question",
+      "text": "Qual habilidade você desenvolveria para realizar um sonho?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir que o melhor ainda está por vir?"
+    },
+    {
+      "type": "question",
+      "text": "Qual projeto te daria a sensação de ter deixado um legado?"
+    },
+    {
+      "type": "question",
+      "text": "O que te dá vontade de transformar a sua vida agora?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sonho te faz sentir que vale a pena acordar todo dia?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir orgulho ao terminar um projeto?"
+    },
+    {
+      "type": "question",
+      "text": "Qual aprendizado recente acendeu uma faísca em você?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de dominar para se sentir mais completo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sonho parece pequeno para os outros mas é enorme para você?"
+    },
+    {
+      "type": "question",
+      "text": "O que te dá vontade de estudar até de madrugada?"
+    },
+    {
+      "type": "question",
+      "text": "Qual paixão te faz esquecer a fome e o cansaço?"
+    },
+    {
+      "type": "question",
+      "text": "O que te empolga sobre aprender algo que você sempre evitou?"
+    },
+    {
+      "type": "question",
+      "text": "Qual meta te faria sentir que superou os seus limites?"
+    },
+    {
+      "type": "question",
+      "text": "O que te inspira quando você vê alguém realizando um sonho?"
+    },
+    {
+      "type": "question",
+      "text": "Qual projeto te daria a sensação de estar no seu auge?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz querer melhorar numa habilidade que você ama?"
+    },
+    {
+      "type": "question",
+      "text": "Qual curiosidade te acompanha desde criança?"
+    },
+    {
+      "type": "question",
+      "text": "O que te daria coragem de mostrar o seu talento ao mundo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sonho te faz sentir que tem um propósito maior?"
+    },
+    {
+      "type": "question",
+      "text": "O que te empolga sobre começar algo difícil?"
+    },
+    {
+      "type": "question",
+      "text": "Qual realização te traria a maior paz interior?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir que está vivendo a sua melhor versão?"
+    },
+    {
+      "type": "question",
+      "text": "Qual aventura você embarcaria só pela experiência?"
+    },
+    {
+      "type": "question",
+      "text": "O que te move quando você imagina o impacto que pode causar?"
+    },
+    {
+      "type": "question",
+      "text": "Qual habilidade você gostaria de ver florescer em você?"
+    },
+    {
+      "type": "question",
+      "text": "O que te dá vontade de transformar uma ideia em realidade?"
+    },
+    {
+      "type": "question",
+      "text": "Qual paixão te faz sentir conectado ao seu eu mais autêntico?"
+    },
+    {
+      "type": "question",
+      "text": "O que te inspira a crescer mesmo quando é desconfortável?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sonho te daria a sensação de ter vivido plenamente?"
+    },
+    {
+      "type": "question",
+      "text": "O que te empolga sobre as suas próprias capacidades?"
+    },
+    {
+      "type": "question",
+      "text": "Qual meta te faria sentir que valeu cada noite mal dormida?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz acreditar que pode ir mais longe?"
+    },
+    {
+      "type": "question",
+      "text": "Qual projeto criativo vive na sua imaginação?"
+    },
+    {
+      "type": "question",
+      "text": "O que te dá vontade de dedicar a vida a algo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual habilidade você admira tanto que treinaria todo dia?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir que está fazendo a diferença?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sonho te dá borboletas no estômago de empolgação?"
+    },
+    {
+      "type": "question",
+      "text": "O que te move quando você pensa em deixar um legado?"
+    },
+    {
+      "type": "question",
+      "text": "Qual paixão te faz querer compartilhar o que sabe?"
+    },
+    {
+      "type": "question",
+      "text": "O que te empolga sobre se reinventar?"
+    },
+    {
+      "type": "question",
+      "text": "Qual conquista te faria sentir profundamente realizado?"
+    },
+    {
+      "type": "question",
+      "text": "O que te dá energia para encarar um grande objetivo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual curiosidade você gostaria de transformar em especialidade?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir vivo quando você cria algo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sonho te faz acordar com um sorriso?"
+    },
+    {
+      "type": "question",
+      "text": "O que te inspira a transformar dificuldades em oportunidades?"
+    },
+    {
+      "type": "question",
+      "text": "Qual habilidade você gostaria de aperfeiçoar este ano?"
+    },
+    {
+      "type": "question",
+      "text": "O que te move a buscar o que parece fora do seu alcance?"
+    },
+    {
+      "type": "question",
+      "text": "Qual projeto te daria a sensação de ter cumprido um sonho?"
+    },
+    {
+      "type": "question",
+      "text": "O que te empolga sobre descobrir do que você é capaz?"
+    },
+    {
+      "type": "question",
+      "text": "Qual paixão te traz a sensação de estar no fluxo?"
+    },
+    {
+      "type": "question",
+      "text": "O que te dá coragem de apostar em você mesmo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sonho você sente que merece a sua dedicação total?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir que cada esforço vale a pena?"
+    },
+    {
+      "type": "question",
+      "text": "Qual meta te empolga a ponto de mudar a sua rotina?"
+    },
+    {
+      "type": "question",
+      "text": "O que te move quando você visualiza o seu futuro ideal?"
+    },
+    {
+      "type": "question",
+      "text": "Qual habilidade você gostaria de levar para o próximo nível?"
+    },
+    {
+      "type": "question",
+      "text": "O que te inspira a ser corajoso nas suas escolhas?"
+    },
+    {
+      "type": "question",
+      "text": "Qual projeto te faria sentir que deixou a sua marca no mundo?"
+    },
+    {
+      "type": "question",
+      "text": "O que te dá vontade de aprender sem pensar no resultado?"
+    },
+    {
+      "type": "question",
+      "text": "Qual paixão te faz sentir que nasceu para isso?"
+    },
+    {
+      "type": "question",
+      "text": "O que te empolga sobre transformar um talento em realização?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sonho te daria a maior sensação de liberdade?"
+    },
+    {
+      "type": "question",
+      "text": "O que te move quando você pensa em ajudar os outros com o que sabe?"
+    },
+    {
+      "type": "question",
+      "text": "Qual conquista te faria sentir imensamente grato à vida?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz acreditar que vale a pena correr atrás?"
+    },
+    {
+      "type": "question",
+      "text": "Qual habilidade você gostaria de redescobrir em você?"
+    },
+    {
+      "type": "question",
+      "text": "O que te dá vontade de criar algo que dure?"
+    },
+    {
+      "type": "question",
+      "text": "Qual paixão te faz sentir que o tempo passa rápido demais?"
+    },
+    {
+      "type": "question",
+      "text": "O que te inspira nas pessoas que vivem com propósito?"
+    },
+    {
+      "type": "question",
+      "text": "Qual meta te faria sentir que se superou de verdade?"
+    },
+    {
+      "type": "question",
+      "text": "O que te move quando você imagina realizar o impossível?"
+    },
+    {
+      "type": "question",
+      "text": "Qual projeto te daria a maior sensação de orgulho?"
+    },
+    {
+      "type": "question",
+      "text": "O que te empolga sobre os desafios que ainda virão?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sonho te faz sentir que tem muito a contribuir?"
+    },
+    {
+      "type": "question",
+      "text": "O que te dá coragem de seguir um caminho diferente?"
+    },
+    {
+      "type": "question",
+      "text": "Qual habilidade você gostaria de transformar em profissão?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir que está construindo algo significativo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual paixão te conecta com a sua maior alegria?"
+    },
+    {
+      "type": "question",
+      "text": "O que te inspira a recomeçar quantas vezes for preciso?"
+    },
+    {
+      "type": "question",
+      "text": "Qual meta te empolga a ponto de você já estar planejando?"
+    },
+    {
+      "type": "question",
+      "text": "O que te move quando você pensa em quem quer se tornar?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sonho te daria a certeza de ter vivido com intensidade?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir uma chama de inspiração por dentro?"
+    },
+    {
+      "type": "question",
+      "text": "Qual projeto te faria sentir que realizou o seu chamado?"
+    },
+    {
+      "type": "question",
+      "text": "O que te dá vontade de explorar territórios desconhecidos?"
+    },
+    {
+      "type": "question",
+      "text": "Qual habilidade você admira e quer conquistar com persistência?"
+    },
+    {
+      "type": "question",
+      "text": "O que te empolga sobre o potencial que existe em você?"
+    },
+    {
+      "type": "question",
+      "text": "Qual paixão te faz sentir gratidão por cada dia?"
+    },
+    {
+      "type": "question",
+      "text": "O que te move a transformar sonhos em planos concretos?"
+    },
+    {
+      "type": "question",
+      "text": "Qual meta te faria sentir profundamente orgulhoso da sua jornada?"
+    },
+    {
+      "type": "question",
+      "text": "O que te inspira a não desistir mesmo diante de obstáculos?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sonho te faz sentir que o melhor ainda está por vir?"
+    },
+    {
+      "type": "question",
+      "text": "O que te dá energia para perseguir o que você acredita?"
+    },
+    {
+      "type": "question",
+      "text": "Qual projeto te daria a sensação de ter realizado um propósito?"
+    },
+    {
+      "type": "question",
+      "text": "O que te empolga sobre a ideia de evoluir continuamente?"
+    },
+    {
+      "type": "question",
+      "text": "Qual habilidade você gostaria de dominar para inspirar outros?"
+    },
+    {
+      "type": "question",
+      "text": "O que te move quando você sente que está no caminho certo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual paixão te faz sentir que vale a pena cada sacrifício?"
+    },
+    {
+      "type": "question",
+      "text": "O que te inspira a sonhar cada vez mais alto?"
+    },
+    {
+      "type": "question",
+      "text": "Qual meta te faria sentir que conquistou a sua independência?"
+    },
+    {
+      "type": "question",
+      "text": "O que te dá coragem de mostrar quem você realmente é?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sonho te faz sentir que tem uma missão na vida?"
+    },
+    {
+      "type": "question",
+      "text": "O que te empolga sobre transformar a sua realidade?"
+    },
+    {
+      "type": "question",
+      "text": "Qual projeto te faria sentir que viveu com coragem?"
+    },
+    {
+      "type": "question",
+      "text": "O que te move a buscar a melhor versão de você mesmo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual habilidade você gostaria de cultivar com paixão?"
+    },
+    {
+      "type": "question",
+      "text": "O que te inspira a deixar o mundo um pouco melhor?"
+    },
+    {
+      "type": "question",
+      "text": "Qual meta te empolga tanto que você sente firmeza ao falar dela?"
+    },
+    {
+      "type": "question",
+      "text": "O que te dá vontade de acordar e fazer acontecer todos os dias?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sonho te faz sentir que vale a pena enfrentar qualquer medo?"
+    },
+    {
+      "type": "question",
+      "text": "O que te move quando você pensa no impacto da sua paixão?"
+    },
+    {
+      "type": "question",
+      "text": "Qual projeto te daria a sensação de ter realizado algo único?"
+    },
+    {
+      "type": "question",
+      "text": "O que te empolga sobre a jornada de se tornar quem você quer ser?"
+    },
+    {
+      "type": "question",
+      "text": "Qual habilidade você gostaria de ter para realizar o seu maior sonho?"
+    },
+    {
+      "type": "question",
+      "text": "O que te inspira a transformar curiosidade em conhecimento?"
+    },
+    {
+      "type": "question",
+      "text": "Qual meta te faria sentir que sua vida tem direção e sentido?"
+    },
+    {
+      "type": "question",
+      "text": "O que te move a perseguir o que faz o seu coração acelerar?"
+    }
+  ]
+}

@@ -1,0 +1,1211 @@
+{
+  "id": "mascaras",
+  "theme": "Máscaras",
+  "explores": "o eu público e o privado: percepção, aparência e quem você é de verdade",
+  "color": "#DCE6DA",
+  "textColor": "#2E4730",
+  "accent": "#5E8060",
+  "symbol": "🎭",
+  "cards": [
+    {
+      "type": "question",
+      "text": "Qual versão sua você mostra ao mundo que não é totalmente real?"
+    },
+    {
+      "type": "question",
+      "text": "O que as pessoas pensam de você que não é verdade?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lado seu você esconde da maioria das pessoas?"
+    },
+    {
+      "type": "question",
+      "text": "O que você finge que não te afeta, mas afeta?"
+    },
+    {
+      "type": "question",
+      "text": "Qual imagem você se esforça para passar?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria que as pessoas vissem em você de verdade?"
+    },
+    {
+      "type": "question",
+      "text": "Qual papel você representa que cansa você?"
+    },
+    {
+      "type": "question",
+      "text": "O que você esconde por trás de um sorriso?"
+    },
+    {
+      "type": "question",
+      "text": "Qual parte sua só aparece quando você está sozinho?"
+    },
+    {
+      "type": "question",
+      "text": "O que você finge entender mas não entende?"
+    },
+    {
+      "type": "question",
+      "text": "Qual máscara você usa no trabalho ou em público?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de poder mostrar sem medo de julgamento?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sentimento você costuma disfarçar?"
+    },
+    {
+      "type": "question",
+      "text": "O que as pessoas se surpreenderiam ao saber sobre você?"
+    },
+    {
+      "type": "question",
+      "text": "Qual personagem você interpreta para se proteger?"
+    },
+    {
+      "type": "question",
+      "text": "O que você esconde por achar que ninguém entenderia?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lado seu você revela só para quem confia muito?"
+    },
+    {
+      "type": "question",
+      "text": "O que você finge gostar para se encaixar?"
+    },
+    {
+      "type": "question",
+      "text": "Qual versão sua você abandona quando chega em casa?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de parar de fingir?"
+    },
+    {
+      "type": "question",
+      "text": "Qual imagem de você mesmo você tenta manter?"
+    },
+    {
+      "type": "question",
+      "text": "O que você esconde para não decepcionar os outros?"
+    },
+    {
+      "type": "question",
+      "text": "Qual parte da sua personalidade você suaviza em público?"
+    },
+    {
+      "type": "question",
+      "text": "O que você finge ter superado mas ainda carrega?"
+    },
+    {
+      "type": "question",
+      "text": "Qual máscara te custa mais energia para manter?"
+    },
+    {
+      "type": "question",
+      "text": "O que você mostra de diferente para cada grupo de pessoas?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lado seu você gostaria que fosse mais aceito?"
+    },
+    {
+      "type": "question",
+      "text": "O que você esconde por medo de parecer vulnerável?"
+    },
+    {
+      "type": "question",
+      "text": "Qual versão sua é a mais verdadeira?"
+    },
+    {
+      "type": "question",
+      "text": "O que você finge para evitar conflitos?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sentimento você esconde atrás da sua aparente calma?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de mostrar mas não tem coragem?"
+    },
+    {
+      "type": "question",
+      "text": "Qual fachada você mantém mesmo quando está mal?"
+    },
+    {
+      "type": "question",
+      "text": "O que as pessoas julgam em você por aparência?"
+    },
+    {
+      "type": "question",
+      "text": "Qual parte sua você reprime para ser aceito?"
+    },
+    {
+      "type": "question",
+      "text": "O que você esconde da família que mostra para os amigos?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lado seu surpreenderia até quem te conhece bem?"
+    },
+    {
+      "type": "question",
+      "text": "O que você finge não querer mas deseja muito?"
+    },
+    {
+      "type": "question",
+      "text": "Qual máscara você usa quando está com medo?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria que parassem de presumir sobre você?"
+    },
+    {
+      "type": "question",
+      "text": "Complete: 'A imagem que tento passar é...'"
+    },
+    {
+      "type": "question",
+      "text": "Complete: 'O que escondo da maioria das pessoas é...'"
+    },
+    {
+      "type": "question",
+      "text": "Complete: 'As pessoas acham que eu sou..., mas na verdade...'"
+    },
+    {
+      "type": "question",
+      "text": "Complete: 'A máscara que mais me cansa é...'"
+    },
+    {
+      "type": "question",
+      "text": "Complete: 'Eu finjo que não me importo com...'"
+    },
+    {
+      "type": "question",
+      "text": "Complete: 'O lado meu que poucos conhecem é...'"
+    },
+    {
+      "type": "question",
+      "text": "Complete: 'Eu gostaria de poder mostrar...'"
+    },
+    {
+      "type": "question",
+      "text": "Complete: 'Atrás do meu sorriso, muitas vezes há...'"
+    },
+    {
+      "type": "question",
+      "text": "Complete: 'Eu me sinto livre para ser eu mesmo quando...'"
+    },
+    {
+      "type": "question",
+      "text": "Complete: 'A versão mais verdadeira de mim aparece quando...'"
+    },
+    {
+      "type": "question",
+      "text": "O que você esconde por não querer preocupar quem te ama?"
+    },
+    {
+      "type": "question",
+      "text": "Qual parte sua você só revela em situações extremas?"
+    },
+    {
+      "type": "question",
+      "text": "O que você finge entender de si mesmo mas ainda não compreende?"
+    },
+    {
+      "type": "question",
+      "text": "Qual imagem você construiu que hoje te aprisiona?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de assumir publicamente sem receio?"
+    },
+    {
+      "type": "question",
+      "text": "Qual versão sua você guarda só para os momentos íntimos?"
+    },
+    {
+      "type": "question",
+      "text": "O que as pessoas interpretam errado sobre o seu jeito?"
+    },
+    {
+      "type": "question",
+      "text": "Qual fachada você mantém para parecer mais forte?"
+    },
+    {
+      "type": "question",
+      "text": "O que você esconde por achar que é demais para os outros?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lado seu você teme que descubram?"
+    },
+    {
+      "type": "question",
+      "text": "O que você finge sentir para agradar?"
+    },
+    {
+      "type": "question",
+      "text": "Qual papel social mais te distancia de quem você é?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de mostrar do seu coração?"
+    },
+    {
+      "type": "question",
+      "text": "Qual máscara você usa para se sentir aceito num grupo?"
+    },
+    {
+      "type": "question",
+      "text": "O que você esconde porque tem medo de ser rejeitado?"
+    },
+    {
+      "type": "question",
+      "text": "Qual parte sua você revela aos poucos, com cuidado?"
+    },
+    {
+      "type": "question",
+      "text": "O que você finge para manter as aparências?"
+    },
+    {
+      "type": "question",
+      "text": "Qual versão sua você sente que é a verdadeira por dentro?"
+    },
+    {
+      "type": "question",
+      "text": "O que as pessoas presumem sobre você pela primeira impressão?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sentimento você disfarça com humor?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de revelar para alguém sem medo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual fachada você gostaria de poder largar?"
+    },
+    {
+      "type": "question",
+      "text": "O que você esconde por achar que precisa ser perfeito?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lado seu floresce quando você se sente seguro?"
+    },
+    {
+      "type": "question",
+      "text": "O que você finge ser mais forte do que se sente?"
+    },
+    {
+      "type": "question",
+      "text": "Qual máscara você usa diante de quem você quer impressionar?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria que enxergassem além da sua aparência?"
+    },
+    {
+      "type": "question",
+      "text": "Qual parte de você só sai quando você está à vontade?"
+    },
+    {
+      "type": "question",
+      "text": "O que você esconde por medo de ser mal interpretado?"
+    },
+    {
+      "type": "question",
+      "text": "Qual versão sua você mostra nas redes sociais?"
+    },
+    {
+      "type": "question",
+      "text": "O que você finge ter resolvido na sua vida?"
+    },
+    {
+      "type": "question",
+      "text": "Qual imagem você protege com mais cuidado?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de revelar sobre os seus sonhos?"
+    },
+    {
+      "type": "question",
+      "text": "Qual máscara você usa quando está inseguro?"
+    },
+    {
+      "type": "question",
+      "text": "O que as pessoas não percebem sobre o seu silêncio?"
+    },
+    {
+      "type": "question",
+      "text": "Qual parte sua você esconde por achar que decepcionaria?"
+    },
+    {
+      "type": "question",
+      "text": "O que você finge não se incomodar mas se incomoda muito?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lado seu você gostaria de assumir com orgulho?"
+    },
+    {
+      "type": "question",
+      "text": "O que você esconde para não parecer carente?"
+    },
+    {
+      "type": "question",
+      "text": "Qual versão sua é a que você mais gosta de ser?"
+    },
+    {
+      "type": "question",
+      "text": "O que as pessoas julgam mal em você que é uma qualidade?"
+    },
+    {
+      "type": "question",
+      "text": "Qual fachada você criou para se proteger no passado?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de mostrar do seu lado sensível?"
+    },
+    {
+      "type": "question",
+      "text": "Qual máscara você usa quando está com vergonha?"
+    },
+    {
+      "type": "question",
+      "text": "O que você esconde por achar que ninguém aceitaria?"
+    },
+    {
+      "type": "question",
+      "text": "Qual parte de você surge quando você baixa a guarda?"
+    },
+    {
+      "type": "question",
+      "text": "O que você finge para parecer no controle?"
+    },
+    {
+      "type": "question",
+      "text": "Qual imagem de força você sente que precisa manter?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria que as pessoas perguntassem em vez de presumir?"
+    },
+    {
+      "type": "question",
+      "text": "Qual versão sua você reserva para os seus diários ou pensamentos?"
+    },
+    {
+      "type": "question",
+      "text": "O que você esconde do mundo que adoraria poder dividir?"
+    },
+    {
+      "type": "question",
+      "text": "Qual máscara você gostaria de remover de uma vez?"
+    },
+    {
+      "type": "question",
+      "text": "O que as pessoas não entendem sobre as suas escolhas?"
+    },
+    {
+      "type": "question",
+      "text": "Qual parte de você precisa de mais coragem para mostrar?"
+    },
+    {
+      "type": "question",
+      "text": "O que você finge para não parecer diferente?"
+    },
+    {
+      "type": "question",
+      "text": "Qual fachada você usa para esconder o seu cansaço?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de revelar sobre os seus medos?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lado seu você mostra apenas para quem ama de verdade?"
+    },
+    {
+      "type": "question",
+      "text": "O que você esconde por achar que é fraqueza?"
+    },
+    {
+      "type": "question",
+      "text": "Qual versão sua você gostaria que o mundo conhecesse?"
+    },
+    {
+      "type": "question",
+      "text": "O que você finge para se sentir parte de algo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual máscara você usa para esconder a sua sensibilidade?"
+    },
+    {
+      "type": "question",
+      "text": "O que as pessoas interpretam como frieza e na verdade é proteção?"
+    },
+    {
+      "type": "question",
+      "text": "Qual parte sua você libera quando ninguém está julgando?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de assumir sobre quem você realmente é?"
+    },
+    {
+      "type": "question",
+      "text": "Qual fachada você gostaria de deixar para trás este ano?"
+    },
+    {
+      "type": "question",
+      "text": "O que você esconde por medo de incomodar?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lado seu você só mostra nos seus momentos de criatividade?"
+    },
+    {
+      "type": "question",
+      "text": "O que você finge ter certeza quando está cheio de dúvidas?"
+    },
+    {
+      "type": "question",
+      "text": "Qual imagem você gostaria de desconstruir sobre você mesmo?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de revelar sobre o seu mundo interior?"
+    },
+    {
+      "type": "question",
+      "text": "Qual máscara você usa quando precisa parecer feliz?"
+    },
+    {
+      "type": "question",
+      "text": "O que as pessoas não veem do esforço que você faz?"
+    },
+    {
+      "type": "question",
+      "text": "Qual parte de você merece ser mostrada sem medo?"
+    },
+    {
+      "type": "question",
+      "text": "O que você finge para manter a paz ao seu redor?"
+    },
+    {
+      "type": "question",
+      "text": "Qual fachada você usa para esconder a sua vulnerabilidade?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de mostrar do seu verdadeiro eu hoje?"
+    },
+    {
+      "type": "question",
+      "text": "Qual versão sua você esconde por achar que não seria amada?"
+    },
+    {
+      "type": "question",
+      "text": "O que você esconde por trás da sua aparente independência?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lado seu floresce nas suas relações mais íntimas?"
+    },
+    {
+      "type": "question",
+      "text": "O que você finge para não mostrar o quanto algo te importa?"
+    },
+    {
+      "type": "question",
+      "text": "Qual máscara te impede de se conectar de verdade com os outros?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de revelar sobre as suas inseguranças?"
+    },
+    {
+      "type": "question",
+      "text": "Qual parte de você você protege como um segredo?"
+    },
+    {
+      "type": "question",
+      "text": "O que as pessoas se surpreenderiam ao descobrir sobre o seu passado?"
+    },
+    {
+      "type": "question",
+      "text": "Qual fachada você sente que finalmente pode largar?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de mostrar sobre o seu coração para quem ama?"
+    },
+    {
+      "type": "question",
+      "text": "Qual versão sua é a mais autêntica que existe?"
+    },
+    {
+      "type": "question",
+      "text": "O que você esconde por medo de não ser compreendido?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lado seu você gostaria de abraçar publicamente?"
+    },
+    {
+      "type": "question",
+      "text": "O que você finge ter superado para parecer mais maduro?"
+    },
+    {
+      "type": "question",
+      "text": "Qual máscara você usaria menos se confiasse mais nas pessoas?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria que as pessoas vissem quando olham para você?"
+    },
+    {
+      "type": "question",
+      "text": "Qual parte de você espera o momento certo para aparecer?"
+    },
+    {
+      "type": "question",
+      "text": "O que você esconde por achar que precisa proteger os outros?"
+    },
+    {
+      "type": "question",
+      "text": "Qual fachada você construiu que já não combina mais com você?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de revelar sobre os seus verdadeiros desejos?"
+    },
+    {
+      "type": "question",
+      "text": "Qual versão sua você reserva para os seus momentos de paz?"
+    },
+    {
+      "type": "question",
+      "text": "O que você finge para não parecer vulnerável diante dos outros?"
+    },
+    {
+      "type": "question",
+      "text": "Qual máscara você gostaria de trocar pela sua verdade?"
+    },
+    {
+      "type": "question",
+      "text": "O que as pessoas não percebem sobre a sua força interior?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lado seu você gostaria de mostrar sem receio de julgamento?"
+    },
+    {
+      "type": "question",
+      "text": "O que você esconde por achar que mudaria a forma como te veem?"
+    },
+    {
+      "type": "question",
+      "text": "Qual parte de você está pronta para finalmente ser revelada?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lado seu você revela quando está realmente confortável?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria que as pessoas notassem sem você dizer?"
+    },
+    {
+      "type": "question",
+      "text": "Qual versão sua aparece quando você está empolgado?"
+    },
+    {
+      "type": "question",
+      "text": "O que você esconde por achar que pareceria infantil?"
+    },
+    {
+      "type": "question",
+      "text": "Qual máscara você usa em reuniões de família?"
+    },
+    {
+      "type": "question",
+      "text": "O que você finge não perceber sobre como te tratam?"
+    },
+    {
+      "type": "question",
+      "text": "Qual parte sua você só compartilha em conversas profundas?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de mostrar do seu senso de humor verdadeiro?"
+    },
+    {
+      "type": "question",
+      "text": "Qual imagem você sente que precisa manter no trabalho?"
+    },
+    {
+      "type": "question",
+      "text": "O que você esconde para não parecer ambicioso demais?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lado seu surge quando você confia plenamente em alguém?"
+    },
+    {
+      "type": "question",
+      "text": "O que você finge para parecer mais sociável?"
+    },
+    {
+      "type": "question",
+      "text": "Qual parte da sua história você raramente compartilha?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de revelar sobre as suas ambições?"
+    },
+    {
+      "type": "question",
+      "text": "Qual máscara você usa quando se sente deslocado?"
+    },
+    {
+      "type": "question",
+      "text": "O que você esconde por achar que ninguém se interessaria?"
+    },
+    {
+      "type": "question",
+      "text": "Qual versão sua você mostra quando quer agradar?"
+    },
+    {
+      "type": "question",
+      "text": "O que você finge para esconder o seu nervosismo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lado seu você revela só nos seus hobbies?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria que enxergassem na sua sensibilidade?"
+    },
+    {
+      "type": "question",
+      "text": "Qual imagem você projeta para parecer mais confiante?"
+    },
+    {
+      "type": "question",
+      "text": "O que você esconde sobre os seus verdadeiros sentimentos?"
+    },
+    {
+      "type": "question",
+      "text": "Qual parte sua você guarda para as pessoas certas?"
+    },
+    {
+      "type": "question",
+      "text": "O que você finge para não mostrar fraqueza?"
+    },
+    {
+      "type": "question",
+      "text": "Qual máscara você usa quando está exausto?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de assumir sobre a sua personalidade?"
+    },
+    {
+      "type": "question",
+      "text": "Qual versão sua você reserva para os seus melhores amigos?"
+    },
+    {
+      "type": "question",
+      "text": "O que você esconde por achar que seria julgado?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lado seu floresce quando você está inspirado?"
+    },
+    {
+      "type": "question",
+      "text": "O que você finge para parecer mais durão?"
+    },
+    {
+      "type": "question",
+      "text": "Qual parte sua você mostra apenas em momentos especiais?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de revelar sobre a sua bondade?"
+    },
+    {
+      "type": "question",
+      "text": "Qual imagem você se esforça para manter nas redes?"
+    },
+    {
+      "type": "question",
+      "text": "O que você esconde sobre os seus sonhos secretos?"
+    },
+    {
+      "type": "question",
+      "text": "Qual máscara você usa quando se sente inseguro num grupo?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria que as pessoas perguntassem sobre você?"
+    },
+    {
+      "type": "question",
+      "text": "Qual versão sua você esconde por medo de não ser aceita?"
+    },
+    {
+      "type": "question",
+      "text": "O que você finge para se proteger emocionalmente?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lado seu você revela quando se sente compreendido?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de mostrar do seu lado vulnerável?"
+    },
+    {
+      "type": "question",
+      "text": "Qual imagem você protege para parecer no controle?"
+    },
+    {
+      "type": "question",
+      "text": "O que você esconde sobre as suas próprias dúvidas?"
+    },
+    {
+      "type": "question",
+      "text": "Qual parte sua você compartilha aos poucos com novas pessoas?"
+    },
+    {
+      "type": "question",
+      "text": "O que você finge para evitar conversas difíceis?"
+    },
+    {
+      "type": "question",
+      "text": "Qual máscara você usa quando está com medo de falhar?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de assumir sobre os seus desejos?"
+    },
+    {
+      "type": "question",
+      "text": "Qual versão sua você mostra quando está totalmente à vontade?"
+    },
+    {
+      "type": "question",
+      "text": "O que você esconde por achar que seria mal interpretado?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lado seu surge quando você se sente seguro e amado?"
+    },
+    {
+      "type": "question",
+      "text": "O que você finge para não parecer carente de atenção?"
+    },
+    {
+      "type": "question",
+      "text": "Qual parte sua você revela só para quem conquistou sua confiança?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de mostrar do seu coração generoso?"
+    },
+    {
+      "type": "question",
+      "text": "Qual imagem você mantém para esconder o seu cansaço?"
+    },
+    {
+      "type": "question",
+      "text": "O que você esconde sobre as suas inseguranças mais profundas?"
+    },
+    {
+      "type": "question",
+      "text": "Qual máscara você usa quando precisa ser forte por alguém?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria que percebessem além das aparências?"
+    },
+    {
+      "type": "question",
+      "text": "Qual versão sua você guarda para os momentos de intimidade?"
+    },
+    {
+      "type": "question",
+      "text": "O que você finge para parecer mais despreocupado?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lado seu você revela nas suas paixões?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de assumir sobre quem você ama?"
+    },
+    {
+      "type": "question",
+      "text": "Qual imagem você projeta para se sentir aceito?"
+    },
+    {
+      "type": "question",
+      "text": "O que você esconde por achar que ninguém entenderia a sua dor?"
+    },
+    {
+      "type": "question",
+      "text": "Qual parte sua você mostra só quando se sente livre?"
+    },
+    {
+      "type": "question",
+      "text": "O que você finge para manter a harmonia ao seu redor?"
+    },
+    {
+      "type": "question",
+      "text": "Qual máscara você usa quando está com vergonha de algo?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de revelar sobre os seus medos íntimos?"
+    },
+    {
+      "type": "question",
+      "text": "Qual versão sua aparece quando você está entre pessoas de confiança?"
+    },
+    {
+      "type": "question",
+      "text": "O que você esconde por achar que seria visto como diferente?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lado seu floresce quando você se permite ser autêntico?"
+    },
+    {
+      "type": "question",
+      "text": "O que você finge para esconder o quanto se importa?"
+    },
+    {
+      "type": "question",
+      "text": "Qual parte sua você protege como um tesouro?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de mostrar da sua criatividade?"
+    },
+    {
+      "type": "question",
+      "text": "Qual imagem você mantém para parecer mais maduro?"
+    },
+    {
+      "type": "question",
+      "text": "O que você esconde sobre o seu lado mais sonhador?"
+    },
+    {
+      "type": "question",
+      "text": "Qual máscara você gostaria de poder largar de vez?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria que enxergassem na sua forma de amar?"
+    },
+    {
+      "type": "question",
+      "text": "Qual versão sua você esconde por medo de decepcionar?"
+    },
+    {
+      "type": "question",
+      "text": "O que você finge para parecer mais resolvido na vida?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lado seu você revela quando ninguém está cobrando nada?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de assumir sobre as suas vontades?"
+    },
+    {
+      "type": "question",
+      "text": "Qual imagem você projeta para esconder a sua insegurança?"
+    },
+    {
+      "type": "question",
+      "text": "O que você esconde sobre o que realmente te faz feliz?"
+    },
+    {
+      "type": "question",
+      "text": "Qual parte sua você só mostra para quem te conhece de verdade?"
+    },
+    {
+      "type": "question",
+      "text": "O que você finge para não parecer sensível demais?"
+    },
+    {
+      "type": "question",
+      "text": "Qual máscara você usa quando se sente fora do lugar?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de revelar sobre o seu mundo íntimo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual versão sua é a que você mais gostaria de ser sempre?"
+    },
+    {
+      "type": "question",
+      "text": "O que você esconde por achar que precisa agradar a todos?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lado seu surge quando você está cercado de afeto?"
+    },
+    {
+      "type": "question",
+      "text": "O que você finge para manter uma imagem de força?"
+    },
+    {
+      "type": "question",
+      "text": "Qual parte sua você guarda para os seus momentos de paz?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de mostrar da sua autenticidade?"
+    },
+    {
+      "type": "question",
+      "text": "Qual imagem você sente que o aprisiona?"
+    },
+    {
+      "type": "question",
+      "text": "O que você esconde sobre as suas necessidades emocionais?"
+    },
+    {
+      "type": "question",
+      "text": "Qual máscara você usa para esconder a sua solidão?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria que percebessem sobre o seu esforço diário?"
+    },
+    {
+      "type": "question",
+      "text": "Qual versão sua você revela quando se sente verdadeiramente livre?"
+    },
+    {
+      "type": "question",
+      "text": "O que você finge para não mostrar o quanto está cansado?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lado seu você compartilha apenas com quem ama?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de assumir sobre os seus sentimentos?"
+    },
+    {
+      "type": "question",
+      "text": "Qual imagem você projeta para se proteger de julgamentos?"
+    },
+    {
+      "type": "question",
+      "text": "O que você esconde sobre o seu lado mais frágil?"
+    },
+    {
+      "type": "question",
+      "text": "Qual parte sua você mostra quando baixa todas as defesas?"
+    },
+    {
+      "type": "question",
+      "text": "O que você finge para parecer sempre bem?"
+    },
+    {
+      "type": "question",
+      "text": "Qual máscara você usa quando teme não ser suficiente?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de revelar sobre as suas esperanças?"
+    },
+    {
+      "type": "question",
+      "text": "Qual versão sua você esconde por achar que é demais?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria que as pessoas vissem na sua essência?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lado seu floresce quando você se sente plenamente aceito?"
+    },
+    {
+      "type": "question",
+      "text": "O que você finge para esconder a sua insegurança?"
+    },
+    {
+      "type": "question",
+      "text": "Qual parte sua você protege dos olhares de fora?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de mostrar da sua ternura?"
+    },
+    {
+      "type": "question",
+      "text": "Qual imagem você mantém para parecer independente?"
+    },
+    {
+      "type": "question",
+      "text": "O que você esconde sobre os seus desejos mais profundos?"
+    },
+    {
+      "type": "question",
+      "text": "Qual máscara você gostaria de trocar pela sua verdade interior?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria que percebessem sobre a sua coragem silenciosa?"
+    },
+    {
+      "type": "question",
+      "text": "Qual versão sua você reserva para os seus momentos mais sinceros?"
+    },
+    {
+      "type": "question",
+      "text": "O que você finge para não mostrar o quanto algo te machuca?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lado seu você revela quando confia totalmente?"
+    },
+    {
+      "type": "question",
+      "text": "Qual imagem você projeta para se sentir parte do grupo?"
+    },
+    {
+      "type": "question",
+      "text": "O que você esconde sobre o seu lado mais autêntico?"
+    },
+    {
+      "type": "question",
+      "text": "Qual parte sua você mostra quando se sente em casa?"
+    },
+    {
+      "type": "question",
+      "text": "O que você finge para não parecer diferente dos outros?"
+    },
+    {
+      "type": "question",
+      "text": "Qual máscara te impede de se mostrar por inteiro?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de revelar sobre a sua história pessoal?"
+    },
+    {
+      "type": "question",
+      "text": "Qual versão sua você gostaria que o mundo finalmente conhecesse?"
+    },
+    {
+      "type": "question",
+      "text": "O que você esconde por medo de mudar a forma como te veem?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lado seu surge quando você se permite ser quem é?"
+    },
+    {
+      "type": "question",
+      "text": "O que você finge para preservar a sua imagem?"
+    },
+    {
+      "type": "question",
+      "text": "Qual parte sua merece ser mostrada com orgulho?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de assumir sobre os seus valores?"
+    },
+    {
+      "type": "question",
+      "text": "Qual imagem você gostaria de finalmente desconstruir?"
+    },
+    {
+      "type": "question",
+      "text": "O que você esconde sobre as suas vontades verdadeiras?"
+    },
+    {
+      "type": "question",
+      "text": "Qual máscara você usa quando precisa parecer inabalável?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria que enxergassem na sua sinceridade?"
+    },
+    {
+      "type": "question",
+      "text": "Qual versão sua você revela apenas em segurança total?"
+    },
+    {
+      "type": "question",
+      "text": "O que você finge para não revelar a sua fragilidade?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lado seu você compartilha com quem te entende de verdade?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de mostrar do seu verdadeiro eu para o mundo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual imagem você projeta que já não combina mais com você?"
+    },
+    {
+      "type": "question",
+      "text": "O que você esconde sobre o que realmente sente?"
+    },
+    {
+      "type": "question",
+      "text": "Qual parte sua está finalmente pronta para ser revelada?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de assumir sem mais medo de julgamento?"
+    },
+    {
+      "type": "question",
+      "text": "Qual máscara você sente que pode, enfim, deixar cair?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de revelar sobre quem você é nos bastidores?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lado seu você esconde mas que é o seu favorito?"
+    }
+  ]
+}

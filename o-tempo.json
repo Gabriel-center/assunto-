@@ -1,0 +1,1211 @@
+{
+  "id": "o-tempo",
+  "theme": "O Tempo",
+  "explores": "sua relação com o passado, o presente, o futuro e a memória",
+  "color": "#DDE0E6",
+  "textColor": "#33384A",
+  "accent": "#5E6680",
+  "symbol": "⏳",
+  "cards": [
+    {
+      "type": "question",
+      "text": "Para qual momento do seu passado você voltaria por um dia?"
+    },
+    {
+      "type": "question",
+      "text": "O que você diria ao seu eu de dez anos atrás?"
+    },
+    {
+      "type": "question",
+      "text": "Qual época da sua vida você considera a mais feliz até agora?"
+    },
+    {
+      "type": "question",
+      "text": "O que você espera de você mesmo daqui a dez anos?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lembrança você gostaria de guardar para sempre?"
+    },
+    {
+      "type": "question",
+      "text": "O que você faria se tivesse mais tempo livre?"
+    },
+    {
+      "type": "question",
+      "text": "Qual fase da sua vida passou rápido demais?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de ter aproveitado mais no passado?"
+    },
+    {
+      "type": "question",
+      "text": "Qual momento presente você gostaria de congelar?"
+    },
+    {
+      "type": "question",
+      "text": "O que você quer construir nos próximos anos?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lembrança da sua vida ainda te emociona?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu sobre a passagem do tempo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual versão futura sua você gostaria de conhecer?"
+    },
+    {
+      "type": "question",
+      "text": "O que você faria diferente se o tempo voltasse?"
+    },
+    {
+      "type": "question",
+      "text": "Qual momento você sente que durou pouco demais?"
+    },
+    {
+      "type": "question",
+      "text": "O que você quer realizar antes de envelhecer?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lembrança você revisita quando precisa de conforto?"
+    },
+    {
+      "type": "question",
+      "text": "O que mudou na sua relação com o tempo ao longo da vida?"
+    },
+    {
+      "type": "question",
+      "text": "Qual época você gostaria de ter vivido?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria que o futuro te reservasse?"
+    },
+    {
+      "type": "question",
+      "text": "Qual momento do presente você está deixando passar?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu a valorizar com a idade?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lembrança você gostaria de reviver exatamente como foi?"
+    },
+    {
+      "type": "question",
+      "text": "O que você espera ter aprendido daqui a vinte anos?"
+    },
+    {
+      "type": "question",
+      "text": "Qual fase da vida você gostaria de viver de novo?"
+    },
+    {
+      "type": "question",
+      "text": "O que você faria se soubesse que o tempo é curto?"
+    },
+    {
+      "type": "question",
+      "text": "Qual momento marcou uma virada na sua vida?"
+    },
+    {
+      "type": "question",
+      "text": "O que você quer deixar para as próximas gerações?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lembrança você gostaria de mostrar a alguém querido?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de fazer hoje que sempre adia?"
+    },
+    {
+      "type": "question",
+      "text": "Qual época da sua vida você entendeu só depois?"
+    },
+    {
+      "type": "question",
+      "text": "O que você diria à pessoa que você será no futuro?"
+    },
+    {
+      "type": "question",
+      "text": "Qual momento você gostaria de ter registrado melhor?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu sobre aproveitar o presente?"
+    },
+    {
+      "type": "question",
+      "text": "Qual versão sua do passado você sente saudade?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de mudar na forma como usa o tempo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lembrança define a sua infância?"
+    },
+    {
+      "type": "question",
+      "text": "O que você quer que diga sobre você no futuro?"
+    },
+    {
+      "type": "question",
+      "text": "Qual momento você considera o mais importante da sua vida?"
+    },
+    {
+      "type": "question",
+      "text": "O que você faria com um ano inteiro só para si?"
+    },
+    {
+      "type": "question",
+      "text": "Complete: 'Se eu pudesse voltar no tempo, eu...'"
+    },
+    {
+      "type": "question",
+      "text": "Complete: 'A época mais feliz da minha vida foi...'"
+    },
+    {
+      "type": "question",
+      "text": "Complete: 'Daqui a dez anos, eu quero...'"
+    },
+    {
+      "type": "question",
+      "text": "Complete: 'A lembrança que mais guardo é...'"
+    },
+    {
+      "type": "question",
+      "text": "Complete: 'O que aprendi sobre o tempo foi...'"
+    },
+    {
+      "type": "question",
+      "text": "Complete: 'Eu gostaria de ter aproveitado mais...'"
+    },
+    {
+      "type": "question",
+      "text": "Complete: 'No futuro, espero ser alguém que...'"
+    },
+    {
+      "type": "question",
+      "text": "Complete: 'O momento que eu congelaria é...'"
+    },
+    {
+      "type": "question",
+      "text": "Complete: 'Com a idade, passei a valorizar...'"
+    },
+    {
+      "type": "question",
+      "text": "Complete: 'O que eu mais adio na vida é...'"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir verdadeiramente presente no agora?"
+    },
+    {
+      "type": "question",
+      "text": "Qual momento do seu dia você mais aprecia?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de viver com mais intensidade hoje?"
+    },
+    {
+      "type": "question",
+      "text": "Qual instante recente você gostaria de prolongar?"
+    },
+    {
+      "type": "question",
+      "text": "O que te ajuda a desacelerar e aproveitar o presente?"
+    },
+    {
+      "type": "question",
+      "text": "Qual coisa simples do agora você valoriza demais?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de fazer mais no seu dia a dia?"
+    },
+    {
+      "type": "question",
+      "text": "Qual momento presente você considera precioso?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz esquecer do tempo de tão bom?"
+    },
+    {
+      "type": "question",
+      "text": "Qual parte da sua rotina atual você vai sentir saudade um dia?"
+    },
+    {
+      "type": "question",
+      "text": "Qual história da sua vida você mais gosta de contar?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de agradecer ao seu passado?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lembrança você guardaria numa cápsula do tempo?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu com uma época difícil?"
+    },
+    {
+      "type": "question",
+      "text": "Qual momento do passado te trouxe até quem você é hoje?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de ter dito a alguém no passado?"
+    },
+    {
+      "type": "question",
+      "text": "Qual fase você superou e hoje agradece ter vivido?"
+    },
+    {
+      "type": "question",
+      "text": "O que você sente ao olhar fotos antigas?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lembrança de juventude ainda te faz sorrir?"
+    },
+    {
+      "type": "question",
+      "text": "O que você mudaria do seu passado, se pudesse?"
+    },
+    {
+      "type": "question",
+      "text": "O que você sonha para o seu futuro?"
+    },
+    {
+      "type": "question",
+      "text": "Qual versão do futuro te deixa esperançoso?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de realizar antes dos próximos cinco anos?"
+    },
+    {
+      "type": "question",
+      "text": "Qual legado você quer construir?"
+    },
+    {
+      "type": "question",
+      "text": "O que você espera ter conquistado na velhice?"
+    },
+    {
+      "type": "question",
+      "text": "Qual sonho de futuro te move hoje?"
+    },
+    {
+      "type": "question",
+      "text": "O que você quer aprender nas próximas décadas?"
+    },
+    {
+      "type": "question",
+      "text": "Qual tipo de pessoa mais velha você quer ser?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de ver acontecer no mundo no seu tempo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual futuro você está construindo com as suas escolhas de hoje?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria que as pessoas lembrassem de você?"
+    },
+    {
+      "type": "question",
+      "text": "Qual marca você quer deixar nas pessoas que ama?"
+    },
+    {
+      "type": "question",
+      "text": "O que você considera tempo bem gasto?"
+    },
+    {
+      "type": "question",
+      "text": "Qual momento te fez perceber como o tempo é valioso?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de viver enquanto ainda há tempo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lembrança você quer criar este ano?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu sobre não desperdiçar os dias?"
+    },
+    {
+      "type": "question",
+      "text": "Qual conversa você gostaria de ter antes que o tempo passe?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de fazer as pazes com o seu passado?"
+    },
+    {
+      "type": "question",
+      "text": "Qual momento te ensinou a valorizar quem está por perto?"
+    },
+    {
+      "type": "question",
+      "text": "Qual ano da sua vida você considera o mais transformador?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu a fazer melhor com o tempo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lembrança você compartilharia para explicar quem você é?"
+    },
+    {
+      "type": "question",
+      "text": "O que mudou na sua forma de ver o futuro?"
+    },
+    {
+      "type": "question",
+      "text": "Qual momento presente você não quer esquecer?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de recuperar do seu passado?"
+    },
+    {
+      "type": "question",
+      "text": "Qual fase você gostaria de ter durado mais?"
+    },
+    {
+      "type": "question",
+      "text": "O que você espera que o seu futuro eu agradeça?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lembrança te dá energia quando você está cansado?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu sobre paciência ao longo dos anos?"
+    },
+    {
+      "type": "question",
+      "text": "Qual momento te fez sentir que o tempo estava do seu lado?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de viver de novo pela primeira vez?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lembrança você guarda como um tesouro?"
+    },
+    {
+      "type": "question",
+      "text": "O que você quer fazer com o tempo que tem pela frente?"
+    },
+    {
+      "type": "question",
+      "text": "Qual época da sua vida você gostaria de revisitar?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir que está aproveitando bem a vida?"
+    },
+    {
+      "type": "question",
+      "text": "Qual momento te ensinou a viver mais o presente?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de ter feito enquanto era mais jovem?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lembrança você gostaria de eternizar?"
+    },
+    {
+      "type": "question",
+      "text": "O que você espera deixar como herança afetiva?"
+    },
+    {
+      "type": "question",
+      "text": "Qual fase você reviveria sem mudar nada?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu a soltar com o passar dos anos?"
+    },
+    {
+      "type": "question",
+      "text": "Qual momento presente você gostaria de saborear mais?"
+    },
+    {
+      "type": "question",
+      "text": "O que você diria sobre o tempo a alguém mais jovem?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lembrança define um capítulo importante da sua vida?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de planejar para o seu futuro?"
+    },
+    {
+      "type": "question",
+      "text": "Qual época te ensinou as lições mais importantes?"
+    },
+    {
+      "type": "question",
+      "text": "O que você sente quando pensa em quanto tempo já passou?"
+    },
+    {
+      "type": "question",
+      "text": "Qual momento você gostaria de ter vivido com mais presença?"
+    },
+    {
+      "type": "question",
+      "text": "O que você quer construir enquanto ainda há tempo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lembrança você reviveria numa tarde nostálgica?"
+    },
+    {
+      "type": "question",
+      "text": "O que mudou na sua relação com o passado?"
+    },
+    {
+      "type": "question",
+      "text": "Qual fase futura você espera com mais expectativa?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu sobre o valor de cada dia?"
+    },
+    {
+      "type": "question",
+      "text": "Qual momento presente você gostaria de guardar na memória?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de realizar enquanto pode?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lembrança te conecta com a sua essência?"
+    },
+    {
+      "type": "question",
+      "text": "O que você quer que o tempo te ensine ainda?"
+    },
+    {
+      "type": "question",
+      "text": "Qual época da sua vida você descreveria como um divisor de águas?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de viver intensamente este ano?"
+    },
+    {
+      "type": "question",
+      "text": "Qual momento você sente que mudou o seu destino?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu a apreciar com a maturidade?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lembrança você gostaria de transmitir aos mais novos?"
+    },
+    {
+      "type": "question",
+      "text": "O que você espera sentir ao olhar para a sua vida no futuro?"
+    },
+    {
+      "type": "question",
+      "text": "Qual fase você gostaria de reviver com a sabedoria de hoje?"
+    },
+    {
+      "type": "question",
+      "text": "O que te faz sentir que o tempo vale a pena?"
+    },
+    {
+      "type": "question",
+      "text": "Qual momento presente você reconhece como especial?"
+    },
+    {
+      "type": "question",
+      "text": "O que você quer deixar de presente para o futuro?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lembrança você levaria para qualquer lugar?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu sobre recomeçar a qualquer idade?"
+    },
+    {
+      "type": "question",
+      "text": "Qual época da sua vida te trouxe mais crescimento?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de fazer antes que o tempo escape?"
+    },
+    {
+      "type": "question",
+      "text": "Qual momento te ensinou a valorizar o presente?"
+    },
+    {
+      "type": "question",
+      "text": "O que você espera que o futuro te traga de bom?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lembrança você guarda com mais carinho?"
+    },
+    {
+      "type": "question",
+      "text": "O que mudou na forma como você vive o seu tempo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual fase você considera o auge da sua vida até agora?"
+    },
+    {
+      "type": "question",
+      "text": "O que você quer realizar nesta etapa da sua vida?"
+    },
+    {
+      "type": "question",
+      "text": "Qual momento você gostaria de reviver com gratidão?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu sobre o tempo observando os mais velhos?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lembrança te traz paz quando você pensa nela?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de construir nos próximos capítulos da sua vida?"
+    },
+    {
+      "type": "question",
+      "text": "Qual época te ensinou a importância de viver o agora?"
+    },
+    {
+      "type": "question",
+      "text": "O que você sente que o tempo te deu de mais valioso?"
+    },
+    {
+      "type": "question",
+      "text": "Qual momento presente você quer aproveitar ao máximo?"
+    },
+    {
+      "type": "question",
+      "text": "O que você espera ter feito quando olhar para trás um dia?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lembrança você gostaria de reviver com quem ama?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu a priorizar com o passar do tempo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual fase da sua vida você abraçaria de novo sem medo?"
+    },
+    {
+      "type": "question",
+      "text": "O que você quer que o seu futuro guarde de hoje?"
+    },
+    {
+      "type": "question",
+      "text": "Qual momento te fez perceber o quanto o tempo é precioso?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de viver enquanto ainda é possível?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lembrança você gostaria de manter viva para sempre?"
+    },
+    {
+      "type": "question",
+      "text": "O que você espera realizar com o tempo que tem?"
+    },
+    {
+      "type": "question",
+      "text": "Qual época te trouxe as melhores histórias para contar?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu sobre aproveitar cada momento?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lembrança define o que o tempo significa para você?"
+    },
+    {
+      "type": "question",
+      "text": "O que você quer cultivar nos seus próximos anos?"
+    },
+    {
+      "type": "question",
+      "text": "Qual momento você gostaria de ter celebrado mais?"
+    },
+    {
+      "type": "question",
+      "text": "O que você sente ao perceber como cresceu com o tempo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual fase você gostaria de honrar pela transformação que trouxe?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de fazer hoje para não se arrepender amanhã?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lembrança te lembra de aproveitar a vida?"
+    },
+    {
+      "type": "question",
+      "text": "O que você quer que o tempo revele sobre você?"
+    },
+    {
+      "type": "question",
+      "text": "Qual momento presente você reconhece como um presente?"
+    },
+    {
+      "type": "question",
+      "text": "O que você espera construir até o fim da sua jornada?"
+    },
+    {
+      "type": "question",
+      "text": "Qual época da sua vida você guardaria para sempre?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu sobre viver plenamente cada fase?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lembrança você reviveria para sentir gratidão de novo?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria que o futuro lembrasse da sua passagem?"
+    },
+    {
+      "type": "question",
+      "text": "Qual momento te ensinou a não deixar o tempo passar em branco?"
+    },
+    {
+      "type": "question",
+      "text": "O que você quer realizar enquanto o tempo está ao seu favor?"
+    },
+    {
+      "type": "question",
+      "text": "Qual estação do ano marca mais memórias na sua vida?"
+    },
+    {
+      "type": "question",
+      "text": "O que o seu eu de criança acharia da sua vida hoje?"
+    },
+    {
+      "type": "question",
+      "text": "Qual ano você gostaria de reviver exatamente como foi?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de ter perguntado a alguém que já partiu?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lembrança de um aniversário te marcou?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de fazer no seu próximo grande marco de vida?"
+    },
+    {
+      "type": "question",
+      "text": "Qual hábito do passado você gostaria de retomar?"
+    },
+    {
+      "type": "question",
+      "text": "O que mudou na sua forma de comemorar o tempo que passa?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lembrança de uma viagem você guarda com mais carinho?"
+    },
+    {
+      "type": "question",
+      "text": "O que você espera estar fazendo neste mesmo dia daqui a um ano?"
+    },
+    {
+      "type": "question",
+      "text": "Qual fase da sua juventude você revisitaria?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu a respeitar sobre o ritmo da vida?"
+    },
+    {
+      "type": "question",
+      "text": "Qual cheiro ou som te transporta direto para o passado?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de planejar para os próximos meses?"
+    },
+    {
+      "type": "question",
+      "text": "Qual momento da sua história você contaria a um neto?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de fazer enquanto tem saúde e energia?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lembrança você reviveria só para sentir aquela alegria de novo?"
+    },
+    {
+      "type": "question",
+      "text": "O que você adiou tanto que virou arrependimento?"
+    },
+    {
+      "type": "question",
+      "text": "Qual época te ensinou o valor da espera?"
+    },
+    {
+      "type": "question",
+      "text": "O que você quer que seja diferente no seu futuro próximo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual momento te fez sentir que estava vivendo plenamente?"
+    },
+    {
+      "type": "question",
+      "text": "O que você faria se ganhasse um dia extra na semana?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lembrança de uma conquista ainda te enche de orgulho?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de aprender a fazer com o tempo livre?"
+    },
+    {
+      "type": "question",
+      "text": "Qual fase você gostaria de ter vivido com menos pressa?"
+    },
+    {
+      "type": "question",
+      "text": "O que você quer construir antes do seu próximo aniversário?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lembrança define o seu maior momento de coragem?"
+    },
+    {
+      "type": "question",
+      "text": "O que o tempo te ensinou sobre as pessoas?"
+    },
+    {
+      "type": "question",
+      "text": "Qual época te trouxe as amizades que você mais valoriza?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de viver com mais frequência no presente?"
+    },
+    {
+      "type": "question",
+      "text": "Qual momento da sua vida você descreveria como mágico?"
+    },
+    {
+      "type": "question",
+      "text": "O que você espera ter realizado na próxima década?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lembrança você gostaria de reviver com os cinco sentidos?"
+    },
+    {
+      "type": "question",
+      "text": "O que mudou na sua relação com a pressa?"
+    },
+    {
+      "type": "question",
+      "text": "Qual fase você gostaria de honrar pelo que ela te ensinou?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de fazer hoje que o seu futuro eu agradeceria?"
+    },
+    {
+      "type": "question",
+      "text": "Qual momento te ensinou que tempo é a coisa mais valiosa?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de ter feito com mais coragem no passado?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lembrança te faz sentir que viveu intensamente?"
+    },
+    {
+      "type": "question",
+      "text": "O que você quer cultivar no presente para colher no futuro?"
+    },
+    {
+      "type": "question",
+      "text": "Qual época da sua vida você revisitaria só para agradecer?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu sobre deixar o passado no passado?"
+    },
+    {
+      "type": "question",
+      "text": "Qual momento presente você reconhece como um marco?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de realizar enquanto ainda dá tempo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lembrança você gostaria de presentear a alguém querido?"
+    },
+    {
+      "type": "question",
+      "text": "O que mudou na forma como você encara o envelhecer?"
+    },
+    {
+      "type": "question",
+      "text": "Qual fase futura você imagina com mais carinho?"
+    },
+    {
+      "type": "question",
+      "text": "O que o tempo te ensinou sobre o que realmente importa?"
+    },
+    {
+      "type": "question",
+      "text": "Qual momento você gostaria de eternizar numa fotografia mental?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de viver antes que essa fase acabe?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lembrança você revisita quando quer se sentir em casa?"
+    },
+    {
+      "type": "question",
+      "text": "O que você quer que o tempo ainda te mostre?"
+    },
+    {
+      "type": "question",
+      "text": "Qual época te trouxe o maior amadurecimento?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de planejar para a sua aposentadoria dos sonhos?"
+    },
+    {
+      "type": "question",
+      "text": "Qual momento te fez perceber o quanto cresceu?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de fazer as pazes antes que o tempo passe?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lembrança de um momento simples te traz felicidade?"
+    },
+    {
+      "type": "question",
+      "text": "O que você espera sentir ao revisitar este ano no futuro?"
+    },
+    {
+      "type": "question",
+      "text": "Qual fase você reviveria para abraçar quem você era?"
+    },
+    {
+      "type": "question",
+      "text": "O que o tempo te ensinou sobre paciência com você mesmo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual momento presente você não quer deixar escapar?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de construir como memória este ano?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lembrança você guarda do seu primeiro grande sonho?"
+    },
+    {
+      "type": "question",
+      "text": "O que você quer aproveitar mais antes que mude de fase?"
+    },
+    {
+      "type": "question",
+      "text": "Qual época te ensinou a valorizar a saúde e o tempo?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de reviver de uma fase marcante?"
+    },
+    {
+      "type": "question",
+      "text": "Qual momento te trouxe a sensação de que tudo valia a pena?"
+    },
+    {
+      "type": "question",
+      "text": "O que você espera deixar registrado da sua jornada?"
+    },
+    {
+      "type": "question",
+      "text": "Qual fase você gostaria de viver de novo com mais presença?"
+    },
+    {
+      "type": "question",
+      "text": "O que o tempo te ensinou sobre os ciclos da vida?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lembrança te conecta com a pessoa que você sempre foi?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de realizar enquanto o momento é propício?"
+    },
+    {
+      "type": "question",
+      "text": "Qual época te trouxe as lições que você mais carrega?"
+    },
+    {
+      "type": "question",
+      "text": "O que você quer viver com intensidade nos próximos anos?"
+    },
+    {
+      "type": "question",
+      "text": "Qual momento presente você gostaria de transformar em lembrança eterna?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu sobre celebrar cada etapa da vida?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lembrança você reviveria com gratidão num dia especial?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria que o futuro guardasse deste momento?"
+    },
+    {
+      "type": "question",
+      "text": "Qual fase você considera o seu maior recomeço?"
+    },
+    {
+      "type": "question",
+      "text": "O que o tempo te ensinou sobre aproveitar quem está por perto?"
+    },
+    {
+      "type": "question",
+      "text": "Qual momento te fez sentir que o tempo é generoso?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de viver antes do próximo grande capítulo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lembrança você gostaria de manter intacta na memória?"
+    },
+    {
+      "type": "question",
+      "text": "O que você espera realizar enquanto tem disposição e sonhos?"
+    },
+    {
+      "type": "question",
+      "text": "Qual época da sua vida você descreveria como inesquecível?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu sobre o presente sendo o que temos de certo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual momento te ensinou a não adiar o que importa?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de construir como legado afetivo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lembrança você levaria para aquecer o coração no futuro?"
+    },
+    {
+      "type": "question",
+      "text": "O que mudou na forma como você aproveita os seus dias?"
+    },
+    {
+      "type": "question",
+      "text": "Qual fase você gostaria de reviver para sentir aquela energia?"
+    },
+    {
+      "type": "question",
+      "text": "O que o tempo te ensinou sobre o valor das pequenas coisas?"
+    },
+    {
+      "type": "question",
+      "text": "Qual momento presente você quer guardar com todo o carinho?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de realizar enquanto ainda é o momento certo?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lembrança define a sua maior alegria até hoje?"
+    },
+    {
+      "type": "question",
+      "text": "O que você espera ter vivido quando fizer um balanço da vida?"
+    },
+    {
+      "type": "question",
+      "text": "Qual época te ensinou a confiar no tempo das coisas?"
+    },
+    {
+      "type": "question",
+      "text": "O que você quer aproveitar antes que essa etapa termine?"
+    },
+    {
+      "type": "question",
+      "text": "Qual momento te trouxe a maior sensação de plenitude?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de reviver de um tempo que não volta?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lembrança te faz valorizar cada momento vivido?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu a fazer melhor com a maturidade?"
+    },
+    {
+      "type": "question",
+      "text": "O que o tempo te ensinou sobre o poder do agora?"
+    },
+    {
+      "type": "question",
+      "text": "Qual momento presente você reconhece como precioso e único?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de construir nos próximos capítulos da sua história?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lembrança você reviveria para se sentir grato pela vida?"
+    },
+    {
+      "type": "question",
+      "text": "O que você espera que o futuro lembre da sua passagem?"
+    },
+    {
+      "type": "question",
+      "text": "Qual época te trouxe a maior sensação de crescimento pessoal?"
+    },
+    {
+      "type": "question",
+      "text": "O que você quer cultivar hoje para não se arrepender depois?"
+    },
+    {
+      "type": "question",
+      "text": "Qual momento te fez perceber que cada instante conta?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de viver plenamente nesta fase?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lembrança você guarda como o seu maior tesouro?"
+    },
+    {
+      "type": "question",
+      "text": "O que o tempo te ensinou sobre soltar o que não importa mais?"
+    },
+    {
+      "type": "question",
+      "text": "Qual fase você abraçaria de novo com toda a sabedoria de hoje?"
+    },
+    {
+      "type": "question",
+      "text": "O que você gostaria de realizar enquanto o tempo está do seu lado?"
+    },
+    {
+      "type": "question",
+      "text": "Qual momento presente você gostaria de viver com mais gratidão?"
+    },
+    {
+      "type": "question",
+      "text": "O que você aprendeu sobre transformar tempo em boas memórias?"
+    },
+    {
+      "type": "question",
+      "text": "Qual lembrança te lembra de que vale a pena viver intensamente?"
+    }
+  ]
+}
